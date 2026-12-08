@@ -42,6 +42,49 @@
         object-position: center center;
       }
     }
+  
+    /* Additional experience — text-only, accessible disclosure cards. */
+    .experience-bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;align-items:start}
+    .experience-tile{grid-column:span 6;min-width:0;background:var(--ink);color:var(--bg);border-radius:var(--radius);overflow:hidden}
+    .experience-tile--toyota{grid-column:span 7}
+    .experience-tile--sap{grid-column:span 5;background:#e6e3de;color:var(--ink)}
+    .experience-tile--pkr{grid-column:span 5;background:#e6e3de;color:var(--ink)}
+    .experience-tile--telekom{grid-column:span 7;background:#26242a}
+    .experience-tile--health{grid-column:1/-1;background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+    .experience-tile summary{display:flex;flex-direction:column;list-style:none;cursor:pointer;padding:clamp(20px,3vw,42px);min-height:clamp(224px,22vw,320px);gap:14px;position:relative}
+    .experience-tile summary::-webkit-details-marker{display:none}
+    .experience-tile summary:focus-visible{outline:2px solid var(--pink);outline-offset:-5px;border-radius:var(--radius)}
+    .experience-tile__top{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:11px;font-weight:600;letter-spacing:.085em;text-transform:uppercase;opacity:.78}
+    .experience-tile__icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border:1px solid currentColor;border-radius:50%;font-size:23px;line-height:1;font-weight:400;letter-spacing:0;transition:background .2s,color .2s}
+    .experience-tile__icon::before{content:"+"}
+    .experience-tile[open] .experience-tile__icon::before{content:"−"}
+    .experience-tile summary:hover .experience-tile__icon{background:var(--pink);border-color:var(--pink);color:white}
+    .experience-tile__client{display:block;font-size:clamp(36px,5vw,86px);font-weight:500;line-height:.98;letter-spacing:-.055em;overflow-wrap:normal}
+    .experience-tile--telekom .experience-tile__client,.experience-tile--health .experience-tile__client{font-size:clamp(33px,4.2vw,72px)}
+    .experience-tile__headline{font-size:clamp(18px,2vw,29px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
+    .experience-tile__role{display:block;margin-top:auto;padding-top:16px;border-top:1px solid currentColor;font-size:11px;font-weight:600;letter-spacing:.065em;text-transform:uppercase;opacity:.72}
+    .experience-tile__body{padding:0 clamp(20px,3vw,42px) clamp(20px,3vw,42px);font-size:clamp(16px,1.3vw,20px);line-height:1.5;max-width:76ch}
+    .experience-tile__body p{margin:0}
+    .archive-secondary-title{margin:clamp(38px,5vw,70px) 0 22px;font-size:clamp(20px,2.4vw,36px);font-weight:500;letter-spacing:-.035em}
+    .archive .archive-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .archive .archive-grid .archive-card{border-radius:16px}
+    .archive .archive-grid .archive-card figcaption{left:10px;right:10px;bottom:10px;display:block;padding:9px 10px}
+    .archive .archive-grid .archive-card span{display:block;text-align:left;margin-top:3px;font-size:9px}
+    @media(max-width:1023px){.archive .archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:767px){
+      .experience-bento{grid-template-columns:1fr;gap:12px}
+      .experience-tile{grid-column:1/-1;border-radius:20px}
+      .experience-tile summary{min-height:0;padding:24px;gap:13px}
+      .experience-tile__client{font-size:clamp(38px,9vw,54px)}
+      .experience-tile--telekom .experience-tile__client,.experience-tile--health .experience-tile__client{font-size:clamp(30px,7vw,46px)}
+      .experience-tile__body{padding:0 24px 24px}
+      .experience-tile__role{margin-top:8px}
+      .archive .archive-grid{gap:10px}
+      .archive .archive-grid .archive-card figcaption{position:static;border-radius:0;background:var(--ink)}
+      .archive .archive-grid .archive-card{aspect-ratio:auto}
+    }
+    @media(prefers-reduced-motion:reduce){.experience-tile__icon{transition:none}}
+
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://jmsdesign.de/#website","url":"https://jmsdesign.de/de/","name":"JMS — Jan Marko Schneider","inLanguage":"de","publisher":{"@id":"https://jmsdesign.de/#person"}},{"@type":"Person","@id":"https://jmsdesign.de/#person","name":"Jan Marko Schneider","url":"https://jmsdesign.de/de/","jobTitle":["Creative Director","Creative Lead"],"sameAs":["https://www.linkedin.com/in/jan-marko-schneider-1001b715b/"],"knowsAbout":["Brand Communication","Corporate Communications","Creative Direction","Integrated Campaigns"]}]}</script>
 
@@ -220,11 +263,59 @@
       <article class="case case-metro reveal" id="work-metro"><div class="case-meta"><span>06</span><span>B2B-Promotions &amp; Formatentwicklung</span><span>Senior Art Director</span></div><div class="case-grid reverse"><div class="case-copy"><p class="case-client">METRO / HORECA SELECT</p><h3>Kommunikation für die <span class="index-accent index-accent--metro">professionelle Gastronomie.</span></h3><p>Eigenständige Konzeption und Gestaltung neuer Wege der Sortimentskommunikation – von Mailings und Inhouse-Kampagnen bis zu Promotionsformaten.</p><div class="case-tags"><span>B2B-Kommunikation</span><span>Kampagnenentwicklung</span><span>Formatentwicklung</span></div><a class="case-link" href="/de/cases/metro">Case ansehen <span class="external-icon" aria-hidden="true"></span></a><div class="case-proof"><span>Agentur · Liquid Campaign</span><span>Kunde · METRO / HORECA Select</span></div></div><figure class="case-visual portfolio-visual metro-media"><a class="case-visual-link" href="/de/cases/metro" aria-label="METRO / HORECA Select: Projekt ansehen"><img src="/assets/work/web/metro.webp" alt="METRO / HORECA SELECT – Projektansicht" loading="lazy" width="1200" height="900" decoding="async"><figcaption class="visual-caption"><span>METRO / HORECA SELECT</span><span>The Chefs’ Choice</span></figcaption></a></figure></div></article>
     </section>
 
-    <section class="archive section-shell" aria-labelledby="archive-title">
+    <section id="additional-work" class="archive section-shell" aria-labelledby="archive-title">
       <div class="archive-head reveal">
-        <div><h2 id="archive-title">Weitere Arbeiten</h2></div>
-
+        <div><p class="eyebrow">Weitere Projekterfahrung</p><h2 id="archive-title">Beyond the visible<span class="accent-word">.</span></h2></div>
+        <p>Ausgewählte Projekte aus unterschiedlichen Branchen. Kreative Verantwortung, Konzeption und Umsetzung – im Detail aufklappbar.</p>
       </div>
+      <div class="experience-bento">
+        <details class="experience-tile experience-tile--toyota">
+          <summary>
+            <span class="experience-tile__top"><span>01 / Automotive · 2021</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
+            <span class="experience-tile__client">Toyota.</span>
+            <span class="experience-tile__headline">Von der Idee zur Kampagne.</span>
+            <span class="experience-tile__role">Senior Art Director · Kampagnenentwicklung</span>
+          </summary>
+          <div class="experience-tile__body"><p>Ich entwickelte Kampagne und Fahrzeug-Composing eigenständig und stimmte die kreative Richtung direkt mit der Beratung ab. Von der Konzeption bis zur visuellen Umsetzung lag die gestalterische Verantwortung bei mir.</p></div>
+        </details>
+        <details class="experience-tile experience-tile--sap">
+          <summary>
+            <span class="experience-tile__top"><span>02 / Technology · 2021</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
+            <span class="experience-tile__client">SAP.</span>
+            <span class="experience-tile__headline">KI verständlich erzählen.</span>
+            <span class="experience-tile__role">Konzeption · Executive Communications</span>
+          </summary>
+          <div class="experience-tile__body"><p>Für einen SAP-TechEd-Vortrag zum Thema Enterprise AI verantwortete ich die Konzeption, Storyline und visuelle Gestaltung der Präsentation. Der Vortrag wurde tatsächlich gehalten.</p></div>
+        </details>
+        <details class="experience-tile experience-tile--pkr">
+          <summary>
+            <span class="experience-tile__top"><span>03 / Financial Services · 2026</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
+            <span class="experience-tile__client">PKR.</span>
+            <span class="experience-tile__headline">Eine Marke im Alltag.</span>
+            <span class="experience-tile__role">Markenimplementierung · Beratung</span>
+          </summary>
+          <div class="experience-tile__body"><p>In direkter Zusammenarbeit mit der Pensionskasse Rundfunk übertrage ich das bestehende Corporate Design auf unterschiedliche Kommunikationsmedien, ergänze Anwendungsregeln und berate bei gestalterischen Fragestellungen.</p></div>
+        </details>
+        <details class="experience-tile experience-tile--telekom">
+          <summary>
+            <span class="experience-tile__top"><span>04 / B2B Technology</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
+            <span class="experience-tile__client">Telekom / T-Systems.</span>
+            <span class="experience-tile__headline">Komplexität klar vermitteln.</span>
+            <span class="experience-tile__role">Kreative Entwicklung · Informationsdesign</span>
+          </summary>
+          <div class="experience-tile__body"><p>In Zusammenarbeit mit Palmer Hargreaves wirkte ich an der kreativen und inhaltlichen Entwicklung von Technologiekommunikation mit – einschließlich Infografiken und gestalterischer Umsetzung über verschiedene Formate hinweg.</p></div>
+        </details>
+        <details class="experience-tile experience-tile--health">
+          <summary>
+            <span class="experience-tile__top"><span>05 / Healthcare</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
+            <span class="experience-tile__client">Johnson &amp; Johnson.</span>
+            <span class="experience-tile__headline">Orientierung durch Gestaltung.</span>
+            <span class="experience-tile__role">Art Direction · Patientenkommunikation</span>
+          </summary>
+          <div class="experience-tile__body"><p>Im Auftrag von antwerpes verantwortete ich die Gestaltung von Informationsmedien für Patientinnen, Patienten und Angehörige. Redaktionell aufbereitete medizinische Inhalte übersetzte ich in übersichtliche, verständliche Kommunikationsmittel.</p></div>
+        </details>
+      </div>
+      <h3 class="archive-secondary-title">Weitere Arbeitsproben</h3>
       <div class="archive-grid">
         <figure class="archive-card reveal"><img src="/assets/work/web/miele.webp" alt="Miele Professional Cube and Cube X communication" width="1200" height="900" decoding="async" loading="lazy"><figcaption><strong>Miele Professional</strong><span>Produkt- &amp; B2B-Kommunikation</span></figcaption></figure>
         <figure class="archive-card reveal"><img src="/assets/work/web/bmw.webp" alt="BMW Premium Selection campaign: a red chili among green chilies" width="1200" height="900" decoding="async" loading="lazy"><figcaption><strong>BMW</strong><span>Premium Selection · Gebrauchtwagenkampagne</span></figcaption></figure>
