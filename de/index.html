@@ -55,9 +55,11 @@
     .experience-tile summary::-webkit-details-marker{display:none}
     .experience-tile summary:focus-visible{outline:2px solid var(--pink);outline-offset:-5px;border-radius:var(--radius)}
     .experience-tile__top{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:11px;font-weight:600;letter-spacing:.085em;text-transform:uppercase;opacity:.78}
-    .experience-tile__icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border:1px solid currentColor;border-radius:50%;font-size:23px;line-height:1;font-weight:400;letter-spacing:0;transition:background .2s,color .2s}
-    .experience-tile__icon::before{content:"+"}
-    .experience-tile[open] .experience-tile__icon::before{content:"−"}
+    .experience-tile__icon{position:relative;display:block;flex:0 0 38px;width:38px;height:38px;border:1px solid currentColor;border-radius:50%;transition:background .2s,color .2s}
+    .experience-tile__icon::before,.experience-tile__icon::after{content:"";position:absolute;inset:0;margin:auto;background:currentColor;border-radius:1px;pointer-events:none}
+    .experience-tile__icon::before{width:16px;height:2px}
+    .experience-tile__icon::after{width:2px;height:16px}
+    .experience-tile[open] .experience-tile__icon::after{display:none}
     .experience-tile summary:hover .experience-tile__icon{background:var(--pink);border-color:var(--pink);color:white}
     .experience-tile__client{display:block;font-size:clamp(36px,5vw,86px);font-weight:500;line-height:1.04;letter-spacing:-.01em;overflow-wrap:anywhere}
     .experience-tile--telekom .experience-tile__client,.experience-tile--health .experience-tile__client{font-size:clamp(32px,3.8vw,64px)}
