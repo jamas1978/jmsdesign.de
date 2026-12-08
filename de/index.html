@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=261118-experience-metrics">
+  <link rel="stylesheet" href="/styles.css?v=261208-open-tracking">
 
   <style>
     /* Mobile: archive previews show the complete 4:3 artwork without cropping */
@@ -59,20 +59,20 @@
     .experience-tile__icon::before{content:"+"}
     .experience-tile[open] .experience-tile__icon::before{content:"−"}
     .experience-tile summary:hover .experience-tile__icon{background:var(--pink);border-color:var(--pink);color:white}
-    .experience-tile__client{display:block;font-size:clamp(36px,5vw,86px);font-weight:500;line-height:.98;letter-spacing:-.055em;overflow-wrap:normal}
-    .experience-tile--telekom .experience-tile__client,.experience-tile--health .experience-tile__client{font-size:clamp(33px,4.2vw,72px)}
-    .experience-tile__headline{font-size:clamp(18px,2vw,29px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
+    .experience-tile__client{display:block;font-size:clamp(36px,5vw,86px);font-weight:500;line-height:1.04;letter-spacing:-.01em;overflow-wrap:anywhere}
+    .experience-tile--telekom .experience-tile__client,.experience-tile--health .experience-tile__client{font-size:clamp(32px,3.8vw,64px)}
+    .experience-tile__headline{font-size:clamp(18px,2vw,29px);font-weight:500;letter-spacing:normal;line-height:1.22}
     .experience-tile__role{display:block;margin-top:auto;padding-top:16px;border-top:1px solid currentColor;font-size:11px;font-weight:600;letter-spacing:.065em;text-transform:uppercase;opacity:.72}
     .experience-tile__body{padding:0 clamp(20px,3vw,42px) clamp(20px,3vw,42px);font-size:clamp(16px,1.3vw,20px);line-height:1.5;max-width:76ch}
     .experience-tile__body p{margin:0}
-    .archive-secondary-title{margin:clamp(38px,5vw,70px) 0 22px;font-size:clamp(20px,2.4vw,36px);font-weight:500;letter-spacing:-.035em}
+    .archive-secondary-title{margin:clamp(38px,5vw,70px) 0 22px;font-size:clamp(20px,2.4vw,36px);font-weight:500;letter-spacing:normal}
     /* Full-width additional work: preserve the entire artwork and keep captions outside it. */
     .archive .archive-grid{grid-template-columns:minmax(0,1fr);gap:clamp(20px,3vw,42px)}
     .archive .archive-grid .archive-card{border-radius:var(--radius);aspect-ratio:auto;min-width:0}
     .archive .archive-grid .archive-card > img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center}
     .archive .archive-grid .archive-card:hover > img{transform:none}
     .archive .archive-grid .archive-card figcaption{position:static;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-radius:0;background:var(--ink);padding:clamp(16px,2vw,28px)}
-    .archive .archive-grid .archive-card strong{font-size:clamp(18px,2vw,28px);font-weight:500;line-height:1.15;letter-spacing:-.025em}
+    .archive .archive-grid .archive-card strong{font-size:clamp(18px,2vw,28px);font-weight:500;line-height:1.2;letter-spacing:normal}
     .archive .archive-grid .archive-card span{font-size:clamp(11px,1vw,14px);line-height:1.4;text-align:left;opacity:.85}
     @media(max-width:767px){
       .experience-bento{grid-template-columns:1fr;gap:12px}
