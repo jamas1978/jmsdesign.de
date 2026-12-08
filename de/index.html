@@ -22,96 +22,10 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=261209-case-original">
-
-  <style>
-    /* Mobile: archive previews show the complete 4:3 artwork without cropping */
-    @media (max-width: 767px) {
-      .archive-card {
-        min-height: 0 !important;
-        overflow: hidden;
-      }
-
-      .archive-card > img {
-        display: block;
-        width: 100%;
-        height: auto !important;
-        aspect-ratio: 4 / 3;
-        object-fit: contain !important;
-        object-position: center center;
-      }
-    }
-  
-    /* Additional experience — text-only, accessible disclosure cards. */
-    .experience-bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;align-items:start}
-    .experience-tile{grid-column:span 6;min-width:0;background:var(--ink);color:var(--bg);border-radius:var(--radius);overflow:hidden}
-    .experience-tile--toyota{grid-column:span 7}
-    .experience-tile--sap{grid-column:span 5;background:#e6e3de;color:var(--ink)}
-    .experience-tile--pkr{grid-column:span 5;background:#e6e3de;color:var(--ink)}
-    .experience-tile--telekom{grid-column:span 7;background:#26242a}
-    .experience-tile--health{grid-column:1/-1;background:var(--paper);color:var(--ink);border:1px solid var(--line)}
-    .experience-tile summary{display:flex;flex-direction:column;list-style:none;cursor:pointer;padding:clamp(20px,3vw,42px);min-height:clamp(224px,22vw,320px);gap:14px;position:relative}
-    .experience-tile summary::-webkit-details-marker{display:none}
-    .experience-tile summary:focus-visible{outline:2px solid var(--pink);outline-offset:-5px;border-radius:var(--radius)}
-    .experience-tile__top{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:11px;font-weight:600;letter-spacing:.085em;text-transform:uppercase;opacity:.78}
-    .experience-tile__icon{position:relative;display:block;flex:0 0 38px;width:38px;height:38px;border:1px solid currentColor;border-radius:50%;transition:background .2s,color .2s}
-    .experience-tile__icon::before,.experience-tile__icon::after{content:"";position:absolute;inset:0;margin:auto;background:currentColor;border-radius:1px;pointer-events:none}
-    .experience-tile__icon::before{width:16px;height:2px}
-    .experience-tile__icon::after{width:2px;height:16px}
-    .experience-tile[open] .experience-tile__icon::after{display:none}
-    .experience-tile summary:hover .experience-tile__icon{background:var(--pink);border-color:var(--pink);color:white}
-    .experience-tile__client{display:block;font-size:clamp(36px,5vw,86px);font-weight:700;line-height:1.04;letter-spacing:-.01em;overflow-wrap:anywhere}
-    .experience-tile--telekom .experience-tile__client,.experience-tile--health .experience-tile__client{font-size:clamp(32px,3.8vw,64px)}
-    .experience-tile__headline{font-size:clamp(18px,2vw,29px);font-weight:700;letter-spacing:normal;line-height:1.22}
-    .experience-tile__role{display:block;margin-top:auto;padding-top:16px;border-top:1px solid currentColor;font-size:11px;font-weight:600;letter-spacing:.065em;text-transform:uppercase;opacity:.72}
-    .experience-tile__body{padding:0 clamp(20px,3vw,42px) clamp(20px,3vw,42px);font-size:clamp(16px,1.3vw,20px);line-height:1.5;max-width:76ch}
-    .experience-tile__body p{margin:0}
-    .archive-secondary-title{margin:clamp(38px,5vw,70px) 0 22px;font-size:clamp(20px,2.4vw,36px);font-weight:700;letter-spacing:normal}
-    /* Full-width additional work: preserve the entire artwork and keep captions outside it. */
-    .archive .archive-grid{grid-template-columns:minmax(0,1fr);gap:clamp(20px,3vw,42px)}
-    .archive .archive-grid .archive-card{border-radius:var(--radius);aspect-ratio:auto;min-width:0}
-    .archive .archive-grid .archive-card > img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center}
-    .archive .archive-grid .archive-card:hover > img{transform:none}
-    .archive .archive-grid .archive-card figcaption{position:static;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-radius:0;background:var(--ink);padding:clamp(16px,2vw,28px)}
-    .archive .archive-grid .archive-card strong{font-size:clamp(18px,2vw,28px);font-weight:700;line-height:1.2;letter-spacing:normal}
-    .archive .archive-grid .archive-card span{font-size:clamp(11px,1vw,14px);line-height:1.4;text-align:left;opacity:.85}
-    @media(max-width:767px){
-      .experience-bento{grid-template-columns:1fr;gap:12px}
-      .experience-tile{grid-column:1/-1;border-radius:20px}
-      .experience-tile summary{min-height:0;padding:24px;gap:13px}
-      .experience-tile__client{font-size:clamp(38px,9vw,54px)}
-      .experience-tile--telekom .experience-tile__client,.experience-tile--health .experience-tile__client{font-size:clamp(30px,7vw,46px)}
-      .experience-tile__body{padding:0 24px 24px}
-      .experience-tile__role{margin-top:8px}
-      .archive .archive-grid{gap:20px}
-      .archive .archive-grid .archive-card{border-radius:20px}
-      .archive .archive-grid .archive-card figcaption{display:block;padding:16px}
-      .archive .archive-grid .archive-card span{display:block;margin-top:6px}
-    }
-    @media(prefers-reduced-motion:reduce){.experience-tile__icon{transition:none}}
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=261209-type-system">
 
   
-    /* Client accents: brand colors, restrained to the disclosure controls and open state.
-       Toyota: official Brand Hub; SAP: SAP design system; PKR: brand portal;
-       Telekom: Telekom Magenta; J&J: sRGB sampled from the official RGB logo. */
-    .experience-tile{--client-accent:var(--pink);--tile-base:var(--ink);background:var(--tile-base);transition:background .22s ease,box-shadow .22s ease}
-    .experience-tile--toyota{--client-accent:#EB0A1E}
-    .experience-tile--sap{--client-accent:#0070F2;--tile-base:#e6e3de}
-    .experience-tile--pkr{--client-accent:#005694;--tile-base:#e6e3de}
-    .experience-tile--telekom{--client-accent:#E20074;--tile-base:#26242a}
-    .experience-tile--health{--client-accent:#F23000;--tile-base:var(--paper)}
-    .experience-tile__top{opacity:1}
-    .experience-tile__top>span:first-child{opacity:.78}
-    .experience-tile__icon{background:var(--client-accent);border-color:var(--client-accent);color:#fff}
-    .experience-tile summary:hover .experience-tile__icon,.experience-tile[open] .experience-tile__icon{background:var(--client-accent);border-color:var(--client-accent);color:#fff;box-shadow:0 0 0 3px color-mix(in srgb,var(--client-accent) 25%,transparent)}
-    .experience-tile summary:focus-visible{outline-color:var(--client-accent)}
-    .experience-tile__accent{color:var(--client-accent)}
-    .experience-tile[open]{box-shadow:inset 0 0 0 2px var(--client-accent);background:color-mix(in srgb,var(--client-accent) 8%,var(--tile-base))}
-    .experience-tile[open] .experience-tile__role{border-top-color:var(--client-accent);opacity:1}
-    @media(prefers-reduced-motion:reduce){.experience-tile{transition:none}}
-
-  </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://jmsdesign.de/#website","url":"https://jmsdesign.de/de/","name":"JMS — Jan Marko Schneider","inLanguage":"de","publisher":{"@id":"https://jmsdesign.de/#person"}},{"@type":"Person","@id":"https://jmsdesign.de/#person","name":"Jan Marko Schneider","url":"https://jmsdesign.de/de/","jobTitle":["Creative Director","Creative Lead"],"sameAs":["https://www.linkedin.com/in/jan-marko-schneider-1001b715b/"],"knowsAbout":["Brand Communication","Corporate Communications","Creative Direction","Integrated Campaigns"]}]}</script>
 
   <link rel="canonical" href="https://jmsdesign.de/de/">
