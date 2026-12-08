@@ -574,3 +574,14 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
   font-weight: 700;
   color: #333138;
 }
+
+/* Editorial typography: open tracking for Inter Tight, preserving natural kerning. */
+.hero-title,.project-title,.info-title{letter-spacing:-.02em}
+.section-head h2,.profile-intro h2,.case-copy h3,.statement p,
+.gallery-head h2,.project-next a,.archive-head h2,.positioning-heading h2{letter-spacing:-.015em}
+.contact-mail{letter-spacing:-.025em}
+.cap-row h3,.info-card h2,.legal-copy h2,.contact-path-title,
+.case-results strong,.experience-metrics strong,.stat strong{letter-spacing:-.01em}
+.hero-intro,.project-deck,.info-intro,.profile-main,.positioning-copy>p,
+.project-story .story-label,.logos{letter-spacing:normal}
+.mobile-menu-panel a{letter-spacing:normal}
