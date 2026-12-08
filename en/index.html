@@ -89,6 +89,26 @@
     }
     @media(prefers-reduced-motion:reduce){.experience-tile__icon{transition:none}}
 
+  
+    /* Client accents: brand colors, restrained to the disclosure controls and open state.
+       Toyota: official Brand Hub; SAP: SAP design system; PKR: brand portal;
+       Telekom: Telekom Magenta; J&J: sRGB sampled from the official RGB logo. */
+    .experience-tile{--client-accent:var(--pink);--tile-base:var(--ink);background:var(--tile-base);transition:background .22s ease,box-shadow .22s ease}
+    .experience-tile--toyota{--client-accent:#EB0A1E}
+    .experience-tile--sap{--client-accent:#0070F2;--tile-base:#e6e3de}
+    .experience-tile--pkr{--client-accent:#005694;--tile-base:#e6e3de}
+    .experience-tile--telekom{--client-accent:#E20074;--tile-base:#26242a}
+    .experience-tile--health{--client-accent:#F23000;--tile-base:var(--paper)}
+    .experience-tile__top{opacity:1}
+    .experience-tile__top>span:first-child{opacity:.78}
+    .experience-tile__icon{background:var(--client-accent);border-color:var(--client-accent);color:#fff}
+    .experience-tile summary:hover .experience-tile__icon,.experience-tile[open] .experience-tile__icon{background:var(--client-accent);border-color:var(--client-accent);color:#fff;box-shadow:0 0 0 3px color-mix(in srgb,var(--client-accent) 25%,transparent)}
+    .experience-tile summary:focus-visible{outline-color:var(--client-accent)}
+    .experience-tile__accent{color:var(--client-accent)}
+    .experience-tile[open]{box-shadow:inset 0 0 0 2px var(--client-accent);background:color-mix(in srgb,var(--client-accent) 8%,var(--tile-base))}
+    .experience-tile[open] .experience-tile__role{border-top-color:var(--client-accent);opacity:1}
+    @media(prefers-reduced-motion:reduce){.experience-tile{transition:none}}
+
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://jmsdesign.de/#website","url":"https://jmsdesign.de/en/","name":"JMS — Jan Marko Schneider","inLanguage":"en","publisher":{"@id":"https://jmsdesign.de/#person"}},{"@type":"Person","@id":"https://jmsdesign.de/#person","name":"Jan Marko Schneider","url":"https://jmsdesign.de/en/","jobTitle":["Creative Director","Creative Lead"],"sameAs":["https://www.linkedin.com/in/jan-marko-schneider-1001b715b/"],"knowsAbout":["Brand Communication","Corporate Communications","Creative Direction","Integrated Campaigns"]}]}</script>
 
@@ -277,7 +297,7 @@
         <details class="experience-tile experience-tile--toyota">
           <summary>
             <span class="experience-tile__top"><span>01 / Automotive · 2021</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
-            <span class="experience-tile__client">Toyota.</span>
+            <span class="experience-tile__client">Toyota<span class="experience-tile__accent">.</span></span>
             <span class="experience-tile__headline">From concept to campaign.</span>
             <span class="experience-tile__role">Senior Art Director · Campaign Development</span>
           </summary>
@@ -286,7 +306,7 @@
         <details class="experience-tile experience-tile--sap">
           <summary>
             <span class="experience-tile__top"><span>02 / Technology · 2021</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
-            <span class="experience-tile__client">SAP.</span>
+            <span class="experience-tile__client">SAP<span class="experience-tile__accent">.</span></span>
             <span class="experience-tile__headline">Making AI understandable.</span>
             <span class="experience-tile__role">Concept · Executive Communications</span>
           </summary>
@@ -295,7 +315,7 @@
         <details class="experience-tile experience-tile--pkr">
           <summary>
             <span class="experience-tile__top"><span>03 / Financial Services · 2026</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
-            <span class="experience-tile__client">PKR.</span>
+            <span class="experience-tile__client">PKR<span class="experience-tile__accent">.</span></span>
             <span class="experience-tile__headline">Making a brand work.</span>
             <span class="experience-tile__role">Brand Implementation · Consulting</span>
           </summary>
@@ -304,7 +324,7 @@
         <details class="experience-tile experience-tile--telekom">
           <summary>
             <span class="experience-tile__top"><span>04 / B2B Technology</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
-            <span class="experience-tile__client">Telekom / T-Systems.</span>
+            <span class="experience-tile__client">Telekom / T-Systems<span class="experience-tile__accent">.</span></span>
             <span class="experience-tile__headline">Making complexity clear.</span>
             <span class="experience-tile__role">Creative Development · Information Design</span>
           </summary>
@@ -313,7 +333,7 @@
         <details class="experience-tile experience-tile--health">
           <summary>
             <span class="experience-tile__top"><span>05 / Healthcare</span><span class="experience-tile__icon" aria-hidden="true"></span></span>
-            <span class="experience-tile__client">Johnson &amp; Johnson.</span>
+            <span class="experience-tile__client">Johnson &amp; Johnson<span class="experience-tile__accent">.</span></span>
             <span class="experience-tile__headline">Clarity through design.</span>
             <span class="experience-tile__role">Art Direction · Patient Communications</span>
           </summary>
