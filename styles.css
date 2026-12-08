@@ -585,3 +585,15 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 .hero-intro,.project-deck,.info-intro,.profile-main,.positioning-copy>p,
 .project-story .story-label,.logos{letter-spacing:normal}
 .mobile-menu-panel a{letter-spacing:normal}
+
+/* Strong editorial hierarchy, aligned with the social preview. */
+.portfolio-home .hero-title{font-weight:800;line-height:.90}
+.section-head h2,.profile-intro h2,.case-copy h3,
+.gallery-head h2,.archive-head h2,.positioning-heading h2,
+.cap-row h3,.info-card h2,.legal-copy h2,
+.contact-path-title,.project-story .story-label{font-weight:700}
+.project-title,.info-title,.project-next a{font-weight:700}
+@media(max-width:640px){
+  html[lang="de"] .portfolio-home .hero-title,
+  html[lang="en"] .portfolio-home .hero-title{line-height:.92}
+}
