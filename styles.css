@@ -597,3 +597,12 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
   html[lang="de"] .portfolio-home .hero-title,
   html[lang="en"] .portfolio-home .hero-title{line-height:.95}
 }
+
+/* Restore the October 1 editorial case typography; retain responsive mobile sizing. */
+.case-copy h3{font-weight:500;letter-spacing:-.055em}
+.portfolio-home .case-copy h3{line-height:.91}
+@media(min-width:641px){
+  .portfolio-home .case-copy h3{font-size:clamp(48px,6vw,100px)}
+}
+.project-title{font-weight:500;letter-spacing:-.065em;line-height:.83}
+.gallery-head h2,.project-next a{font-weight:500;letter-spacing:-.055em;line-height:.9}
