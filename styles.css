@@ -151,7 +151,7 @@ img{display:block;max-width:100%}
 .project-hero-grid{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(260px,.8fr);gap:9vw;padding-top:48px;align-items:end}
 .project-title-wrap .eyebrow{margin:0 0 20px}.project-title{margin:0;max-width:1200px}
 .project-deck{max-width:840px;margin:0;color:#4c4950}
-.project-meta{border-top:1px solid var(--line)}.project-meta dl{margin:0}.project-meta-row{display:grid;grid-template-columns:84px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}.project-meta dt{color:var(--muted)}.project-meta dd{margin:0}
+.project-meta{border-top:1px solid var(--line)}.project-meta dl{margin:0}.project-meta-row{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);align-items:start;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}.project-meta dt{color:var(--muted);min-width:0;overflow-wrap:anywhere}.project-meta dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .project-feature{margin:0 24px;border-radius:0;overflow:hidden;min-height:68svh;background:var(--bg);display:grid;place-items:center}
 .project-feature img{width:100%;height:100%;min-height:68svh;object-fit:cover;display:block}
 .case-audi .project-feature img{object-fit:contain;background:var(--bg);padding:5vw}.case-qvest .project-feature img{object-fit:cover}.case-telekom .project-feature{background:#e20074}.case-telekom .project-feature img{object-fit:contain;background:#e20074;padding:4vw}
@@ -883,4 +883,14 @@ h1,h2,h3,.type-h1,.type-h2,.type-h3,.experience-tile__client {
   .case-results p {padding-block:var(--space-5);font-size:15px;line-height:1.4}
   .case-results p+p {border-top:1px solid var(--line)}
   .case-results strong {font-size:clamp(27px,6.5vw,36px);line-height:1.08;margin-bottom:6px;overflow-wrap:normal}
+}
+
+/* Compact project metadata: keep long labels and values separate on phones. */
+@media (max-width:640px) {
+  .project-meta {width:100%;max-width:none;min-width:0}
+  .project-meta-row {grid-template-columns:minmax(0,40%) minmax(0,1fr);column-gap:var(--space-4);row-gap:var(--space-1);padding-block:var(--space-4)}
+  .project-meta dd {line-height:1.4}
+}
+@media (max-width:360px) {
+  .project-meta-row {grid-template-columns:minmax(0,1fr)}
 }
