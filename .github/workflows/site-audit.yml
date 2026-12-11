@@ -1,0 +1,23 @@
+name: Static site audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JavaScript syntax
+        run: |
+          node --check script.js
+          node --check scripts/audit-site.mjs
+      - name: Verify routes, asset references and cache versions
+        run: node scripts/audit-site.mjs
