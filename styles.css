@@ -179,7 +179,7 @@ img{display:block;max-width:100%}
 img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 
 /* v7: Cap Anamur featured case */
-.case-cap{background:var(--cap-blue);color:var(--ink)}.case-cap .case-meta{border-color:rgba(19,18,23,.4);opacity:1}
+.case-cap{background:var(--cap-blue);color:#fff}.case-cap .case-meta{border-color:rgba(255,255,255,.4);opacity:1}
 .cap-media{background:#fff}.cap-media img{object-fit:cover;object-position:center}
 .case-cap-page .project-title em{font-style:normal;color:var(--cap-text-blue)}.case-cap-page .project-feature{background:#079fd7}.case-cap-page .project-feature img{object-fit:contain;background:#079fd7;padding:3vw}
 .cap-gallery .gallery-card{background:#fff}.cap-gallery .gallery-card img{object-fit:cover}.cap-gallery .gallery-card.wide{min-height:520px}
