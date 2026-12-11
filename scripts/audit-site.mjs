@@ -15,6 +15,7 @@ const destination = (page, url) => {
 };
 for (const page of pages) {
   const html = readFileSync(page,'utf8');
+  if (/fonts\.(?:googleapis|gstatic)\.com/i.test(html)) report(page, 'external Google Fonts reference');
   for (const [kind, pattern] of [['css',/href=["'](\/styles\.css[^"']*)["']/],['js',/src=["'](\/script\.js[^"']*)["']/]]) {
     const found = html.match(pattern);
     if (!found) report(page, 'missing shared ' + kind); else versions[kind].add(found[1]);
@@ -34,6 +35,15 @@ for (const page of pages) {
   for (const [tag] of html.matchAll(/<img\b[^>]*>/gi)) if (!/\balt\s*=/.test(tag)) report(page,'missing img alt');
 }
 for (const [kind, values] of Object.entries(versions)) if (values.size!==1) errors.push('Inconsistent '+kind+' versions: '+[...values].join(', '));
+const css = readFileSync('styles.css','utf8');
+if (/fonts\.(?:googleapis|gstatic)\.com/i.test(css)) errors.push('External Google Fonts reference in CSS');
+const fontPaths = [...css.matchAll(/url\(\s*['"]?(\/assets\/fonts\/[^)'"]+\.woff2)['"]?\s*\)/g)].map(m=>m[1]);
+if (!fontPaths.length) errors.push('Missing local WOFF2 declarations');
+for (const path of new Set(fontPaths)) {
+  const local = resolve(root, '.' + path);
+  if (!existsSync(local)) errors.push('Missing font ' + path);
+  else if (readFileSync(local).subarray(0,4).toString() !== 'wOF2') errors.push('Invalid WOFF2 header ' + path);
+}
 console.log('Checked '+pages.length+' production HTML pages.');
 for (const error of errors) console.error(error);
 console.log(errors.length ? errors.length+' findings.' : 'No findings in static checks.');

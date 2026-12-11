@@ -7,6 +7,7 @@ on:
     paths:
       - 'styles.css'
       - 'script.js'
+      - 'assets/fonts/**'
       - 'de/**'
       - 'en/**'
       - '.github/workflows/live-performance.yml'
@@ -58,11 +59,20 @@ jobs:
             curl -fsSL --max-time 20 "https://jmsdesign.de$route?audit=${GITHUB_SHA}" -o live-reports/route.html
             grep -Fq "$css_url" live-reports/route.html
             grep -Fq "$js_url" live-reports/route.html
+            if grep -Eq 'fonts\.(googleapis|gstatic)\.com' live-reports/route.html; then
+              echo "::error::External font reference on $route"; exit 1
+            fi
             echo "Verified $route"
             checked=$((checked+1))
           done < <(find de en -name '*.html' -type f | sort)
           echo "Verified $checked production HTML routes." | tee -a "$GITHUB_STEP_SUMMARY"
           rm -f live-reports/route.html
+          for font in assets/fonts/*.woff2; do
+            curl -fsSL --max-time 20 -D "live-reports/$(basename "$font").headers.txt" "https://jmsdesign.de/$font" -o live-reports/font.woff2
+            cmp -s "$font" live-reports/font.woff2 || { echo "::error::Font differs from repository: $font"; exit 1; }
+          done
+          rm -f live-reports/font.woff2
+          echo "All local WOFF2 files match the repository." >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
