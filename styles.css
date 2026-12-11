@@ -873,3 +873,14 @@ h1,h2,h3,.type-h1,.type-h2,.type-h3,.experience-tile__client {
   .experience-metrics li {overflow-wrap:anywhere}
   .mobile-menu-panel {overflow-y:auto;max-height:calc(100dvh - 100px)}
 }
+
+/* Audi project scope: readable editorial facts at every viewport. */
+.case-results {column-gap:clamp(18px,3vw,48px)}
+.case-results p {min-width:0;overflow-wrap:anywhere}
+.case-results strong {font-size:clamp(24px,3vw,44px);line-height:1.08;overflow-wrap:anywhere;letter-spacing:-.035em;margin-bottom:8px}
+@media (max-width:767px) {
+  .case-results {grid-template-columns:minmax(0,1fr);gap:0;padding-top:0;padding-bottom:0;margin-bottom:var(--space-6)}
+  .case-results p {padding-block:var(--space-5);font-size:15px;line-height:1.4}
+  .case-results p+p {border-top:1px solid var(--line)}
+  .case-results strong {font-size:clamp(27px,6.5vw,36px);line-height:1.08;margin-bottom:6px;overflow-wrap:normal}
+}
