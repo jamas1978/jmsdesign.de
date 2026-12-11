@@ -51,9 +51,18 @@ jobs:
             exit 1
           fi
           echo "Live German homepage references the expected assets; CSS and JS match the repository byte-for-byte." >> "$GITHUB_STEP_SUMMARY"
-          curl -fsSL --max-time 20 "https://jmsdesign.de/en/?audit=${GITHUB_SHA}" -o live-reports/en.html
-          grep -Fq "$css_url" live-reports/en.html
-          grep -Fq "$js_url" live-reports/en.html
+          checked=0
+          while IFS= read -r file; do
+            route="/${file%.html}"
+            if [[ "$route" == */index ]]; then route="${route%index}"; fi
+            curl -fsSL --max-time 20 "https://jmsdesign.de$route?audit=${GITHUB_SHA}" -o live-reports/route.html
+            grep -Fq "$css_url" live-reports/route.html
+            grep -Fq "$js_url" live-reports/route.html
+            echo "Verified $route"
+            checked=$((checked+1))
+          done < <(find de en -name '*.html' -type f | sort)
+          echo "Verified $checked production HTML routes." | tee -a "$GITHUB_STEP_SUMMARY"
+          rm -f live-reports/route.html
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -64,22 +73,27 @@ jobs:
   lighthouse:
     needs: verify-live
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Run mobile Lighthouse on homepage and Audi case
+      - name: Run mobile and desktop Lighthouse
         shell: bash
         env:
           CHROME_PATH: /usr/bin/google-chrome
         run: |
           set -euo pipefail
           mkdir -p lighthouse-reports
+          for page in home audi qvest mini cap-anamur metro lanxess; do
+            url="https://jmsdesign.de/de/"
+            if [ "$page" != home ]; then url="https://jmsdesign.de/de/cases/$page"; fi
+            npm exec --yes --package=lighthouse@12 -- lighthouse "$url" --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse-reports/mobile-$page.json" --quiet
+          done
           for page in home audi; do
             url="https://jmsdesign.de/de/"
-            if [ "$page" = audi ]; then url="https://jmsdesign.de/de/cases/audi"; fi
-            npm exec --yes --package=lighthouse@12 -- lighthouse "$url" --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse-reports/$page.json" --quiet
+            if [ "$page" != home ]; then url="https://jmsdesign.de/de/cases/$page"; fi
+            npm exec --yes --package=lighthouse@12 -- lighthouse "$url" --preset=desktop --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse-reports/desktop-$page.json" --quiet
           done
       - name: Summarize results
         if: always()
@@ -87,7 +101,7 @@ jobs:
           node --input-type=module <<'JS'
           import fs from 'node:fs';
           const rows = ['| Page | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |','|---|---:|---:|---:|---:|---:|---:|---:|'];
-          for (const page of ['home','audi']) {
+          for (const page of ['mobile-home','mobile-audi','mobile-qvest','mobile-mini','mobile-cap-anamur','mobile-metro','mobile-lanxess','desktop-home','desktop-audi']) {
             const file = 'lighthouse-reports/'+page+'.json';
             if (!fs.existsSync(file)) continue;
             const r = JSON.parse(fs.readFileSync(file,'utf8'));
@@ -95,11 +109,12 @@ jobs:
             const metric = key => r.audits?.[key]?.displayValue ?? 'n/a';
             rows.push('| '+[page,score('performance'),score('accessibility'),score('best-practices'),score('seo'),metric('largest-contentful-paint'),metric('cumulative-layout-shift'),metric('total-blocking-time')].join(' | ')+' |');
           }
+          console.log(rows.join('\n'));
           fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,rows.join('\n')+'\n');
           JS
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: lighthouse-mobile
+          name: lighthouse-reports
           path: lighthouse-reports/
           retention-days: 14
