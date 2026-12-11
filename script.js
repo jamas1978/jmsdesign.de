@@ -1,28 +1,15 @@
 const header = document.querySelector('[data-header]');
-const reveals = document.querySelectorAll('.reveal');
-const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
 if (header) {
-  window.addEventListener('scroll', () => {
-    header.classList.toggle('scrolled', window.scrollY > 24);
-  }, { passive: true });
+  const syncHeader = () => header.classList.toggle('scrolled', window.scrollY > 24);
+  syncHeader();
+  window.addEventListener('scroll', syncHeader, { passive: true });
 }
 
-if (!reduced && 'IntersectionObserver' in window) {
-  document.documentElement.classList.add('has-reveal-motion');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('in');
-        io.unobserve(entry.target);
-      }
-    });
-  }, { threshold: .12, rootMargin: '0px 0px -5% 0px' });
-  reveals.forEach(el => io.observe(el));
-}
+// Static portfolio baseline: content is visible without scroll-triggered effects.
 
 // Mobile navigation
 (() => {
@@ -57,6 +44,13 @@ if (!reduced && 'IntersectionObserver' in window) {
 
   menu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', closeMenu);
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      toggle.focus();
+    }
   });
 
   window.addEventListener('resize', () => {
