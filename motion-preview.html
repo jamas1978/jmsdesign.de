@@ -17,103 +17,37 @@
   <meta name="twitter:title" content="Jan Marko Schneider | Creative Lead in Cologne">
   <meta name="twitter:description" content="Creative Lead and Creative Director in Cologne for brand, corporate communications and campaigns. Selected work for Audi, QVEST and Cap Anamur.">
   <meta name="twitter:image" content="https://jmsdesign.de/assets/jmsdesign-social-preview-1200x630.png">
-  <title>JMS Design — Motion Preview</title>
+  <title>JMS Design — Complexity to Clarity Preview</title>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   
   
   
-  <link rel="stylesheet" href="/styles.css?v=261212-contact-01">
-  <style id="hero-motion-preview">
-/* Motion experiment 03: a typographic wave across the complete headline.
-   Only transforms and opacity animate; the original line breaks stay in place. */
-.hero-motion-word {
-  display:inline-block;
-  vertical-align:baseline;
-  white-space:nowrap;
-}
-.hero-motion-dot {
-  display:inline-block;
-  vertical-align:baseline;
-  color:var(--pink);
-  transform-origin:50% 80%;
-}
-@keyframes hero-wave-word {
-  0% {transform:translate3d(var(--travel),.22em,0);opacity:0}
-  18% {opacity:1}
-  67% {transform:translate3d(var(--overshoot),0,0);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
-  100% {transform:translate3d(0,0,0);opacity:1}
-}
-@keyframes hero-wave-dot {
-  0% {transform:translate3d(.8em,-.35em,0) scale(.5);opacity:0}
-  58% {transform:translate3d(-.035em,.015em,0) scale(1.16);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
-  100% {transform:translate3d(0,0,0) scale(1);opacity:1}
-}
-@media (prefers-reduced-motion:no-preference) {
-  .portfolio-home .hero-title .hero-motion-word {
-    animation:hero-wave-word 1.95s cubic-bezier(.18,.72,.24,1) calc(.16s + var(--sequence) * .14s) both !important;
-  }
-  .portfolio-home .hero-title .hero-motion-dot {
-    animation:hero-wave-dot 1.08s cubic-bezier(.16,.76,.28,1) calc(.90s + var(--sequence) * .14s) both !important;
-  }
-}
-
-/* Scroll reprise: independent translate composes with the entrance transform. */
-@media (prefers-reduced-motion:no-preference) {
-  .portfolio-home .hero-title .hero-motion-word {
-    translate:calc(var(--travel) * var(--hero-scroll-progress,0)) 0;
-  }
-}
-
-/* Archive title: a short editorial reveal, leaving the project list static. */
-.archive-motion-word {
-  display:inline-block;
-  vertical-align:baseline;
-  white-space:nowrap;
-}
-.archive-motion-dot {
-  display:inline-block;
-  color:var(--pink);
-  transform-origin:50% 80%;
-}
-@keyframes archive-word-reveal {
-  0% {transform:translate3d(var(--archive-travel),.13em,0);opacity:.2}
-  65% {transform:translate3d(var(--archive-overshoot),0,0);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
-  100% {transform:translate3d(0,0,0);opacity:1}
-}
-@keyframes archive-dot-reveal {
-  0% {transform:translate3d(.35em,-.18em,0) scale(.5);opacity:0}
-  70% {transform:translate3d(-.025em,0,0) scale(1.13);opacity:1}
-  100% {transform:translate3d(0,0,0) scale(1);opacity:1}
-}
-@media (prefers-reduced-motion:no-preference) {
-  #archive-title.archive-motion-ready:not(.archive-motion-played) .archive-motion-word {
-    transform:translate3d(var(--archive-travel),.13em,0);
-    opacity:.2;
-  }
-  #archive-title.archive-motion-ready:not(.archive-motion-played) .archive-motion-dot {opacity:0}
-  #archive-title.archive-motion-played .archive-motion-word {
-    animation:archive-word-reveal 1.65s cubic-bezier(.18,.72,.24,1) var(--archive-delay) both !important;
-  }
-  #archive-title.archive-motion-played .archive-motion-dot {
-    animation:archive-dot-reveal .85s cubic-bezier(.18,.72,.24,1) .8s both !important;
-  }
-}
-
-/* Archive scroll reprise: words drift apart as the heading leaves the viewport. */
-@media (prefers-reduced-motion:no-preference) {
-  #archive-title.archive-motion-played .archive-motion-word {
-    translate:calc(var(--archive-travel) * var(--archive-scroll-progress,0)) 0;
-  }
-}
-</style>
+  <link rel="stylesheet" href="/styles.css?v=261212-metro-01">
+  <link rel="stylesheet" href="/hero-motion.css?v=261212-live-01">
 
   
 
   <link rel="canonical" href="https://jmsdesign.de/en/">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="de_DE">
+<style id="approach-motion-preview">
+
+/* Complexity to clarity — scroll-driven, without changing text flow. */
+#approach-title .approach-word {display:inline-block;vertical-align:baseline}
+#approach-title .approach-idea {color:var(--pink)}
+@media (prefers-reduced-motion:no-preference) {
+  #approach-title.approach-ready .approach-complex {
+    transform:translate3d(calc(var(--dx) * var(--disorder,0)),calc(var(--dy) * var(--disorder,0)),0)
+      rotate(calc(var(--angle) * var(--disorder,0)));
+  }
+  #approach-title.approach-ready .approach-clear {
+    transform:translate3d(0,calc(.12em * var(--clarity-offset,0)),0);
+    opacity:calc(1 - .30 * var(--clarity-offset,0));
+  }
+}
+</style>
 </head>
 <body class="portfolio-home">
   <div class="noise" aria-hidden="true"></div>
@@ -127,12 +61,14 @@
       <a href="#profile">Profile</a>
       <a href="/en/contact">Contact</a>
     </nav>
+    <div class="header-controls">
     <a class="availability" href="/en/contact" aria-label="Open to in-house roles and projects"><span class="availability-dot" aria-hidden="true"></span>Open to in-house roles and projects</a>
-
+    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=8" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=8" lang="de" hreflang="de">DE</a></nav>
     <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu" data-label-open="Open navigation" data-label-close="Close navigation">
       <span></span>
       <span></span>
     </button>
+    </div>
   </header>
 
   <nav class="mobile-menu-panel" id="mobile-menu" aria-label="Mobile navigation" hidden="">
@@ -143,7 +79,7 @@
 
 
   <main id="top">
-    <section class="hero section-shell"><nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html" lang="de" hreflang="de">DE</a></nav>
+    <section class="hero section-shell">
       <div class="hero-kicker">
         <span>Jan Marko Schneider</span>
         <span>Creative Director · Cologne</span>
@@ -348,7 +284,7 @@
     <section id="approach" class="capabilities section-shell">
       <div class="section-head reveal">
         <p class="eyebrow">How I work</p>
-        <h2>The more complex the challenge, the clearer the idea.</h2>
+        <h2 id="approach-title"><span class="approach-word approach-complex" style="--dx:-.12em;--dy:-.13em;--angle:-2deg">The</span> <span class="approach-word approach-complex" style="--dx:.13em;--dy:.13em;--angle:1.8deg">more</span> <span class="approach-word approach-complex" style="--dx:-.07em;--dy:-.11em;--angle:-1.6deg">complex</span> <span class="approach-word approach-complex" style="--dx:.07em;--dy:.17em;--angle:1.5deg">the</span> <span class="approach-word approach-complex" style="--dx:-.09em;--dy:-.09em;--angle:-1.4deg">challenge,</span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the</span> <span class="approach-word approach-clear approach-idea">idea.</span></h2>
         <p class="section-copy">I clarify what the audience needs to understand, develop distinct creative routes and agree on a direction with the people responsible for the brief. Then I guide the team through delivery.</p>
       </div>
       <div class="cap-list">
@@ -413,87 +349,38 @@
 
 
 
-<script id="hero-scroll-preview">
+<script src="/hero-scroll.js?v=261212-live-01" defer></script>
+<script id="approach-scroll-preview">
 (() => {
-  const title = document.querySelector('.hero-title');
+  const title = document.getElementById('approach-title');
   if (!title) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let frame = 0, current = 0, previous = 0;
-  const clamp = n => Math.max(0, Math.min(1, n));
+  const clamp = n => Math.max(0, Math.min(1,n));
+  const ease = n => n*n*(3-2*n);
+  let frame=0, progress=null, last=0;
   function render(now) {
-    frame = 0;
+    frame=0;
     if (reduced.matches) {
-      current = 0; previous = 0;
-      title.style.removeProperty('--hero-scroll-progress');
-      return;
+      title.classList.remove('approach-ready');
+      progress=null; last=0; return;
     }
-    const y = Math.max(0, window.scrollY);
-    const rect = title.getBoundingClientRect();
-    const range = Math.max(150, rect.bottom + y - (window.innerHeight * .15));
-    const p = clamp((y - 24) / Math.max(1, range - 24));
-    const target = 1.35 * p * p * (3 - 2 * p);
-    const dt = previous ? Math.min(48, now - previous) : 16;
-    previous = now;
-    current += (target - current) * (1 - Math.exp(-dt / 85));
-    if (Math.abs(target - current) < .001) current = target;
-    title.style.setProperty('--hero-scroll-progress', current.toFixed(4));
-    if (current !== target) frame = requestAnimationFrame(render);
-    else previous = 0;
+    const rect=title.getBoundingClientRect();
+    const vh=window.innerHeight;
+    const target=clamp((vh*.94-rect.top)/Math.max(1,vh*.52));
+    const dt=last?Math.min(48,now-last):16;
+    last=now;
+    progress=progress===null?target:progress+(target-progress)*(1-Math.exp(-dt/105));
+    if(Math.abs(target-progress)<.001) progress=target;
+    title.style.setProperty('--disorder',(1-ease(clamp(progress/.76))).toFixed(4));
+    title.style.setProperty('--clarity-offset',(1-ease(clamp((progress-.25)/.75))).toFixed(4));
+    title.classList.add('approach-ready');
+    if(progress!==target) frame=requestAnimationFrame(render); else last=0;
   }
-  const schedule = () => { if (!frame) frame = requestAnimationFrame(render); };
-  window.addEventListener('scroll', schedule, {passive:true});
-  window.addEventListener('resize', schedule, {passive:true});
-  window.addEventListener('pageshow', schedule);
-  if (reduced.addEventListener) reduced.addEventListener('change', schedule);
-  schedule();
-})();
-
-/* Trigger the archive headline once, when it reaches the viewport. */
-(() => {
-  const title = document.getElementById('archive-title');
-  if (!title || !('IntersectionObserver' in window) ||
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const observer = new IntersectionObserver(entries => {
-    if (!entries.some(entry => entry.isIntersecting)) return;
-    title.classList.add('archive-motion-played');
-    observer.disconnect();
-  }, {threshold:.15});
-  title.classList.add('archive-motion-ready');
-  observer.observe(title);
-})();
-
-/* Reversible archive exit, independent of the entrance animation. */
-(() => {
-  const title = document.getElementById('archive-title');
-  if (!title) return;
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let frame = 0, current = 0, previous = 0;
-  const clamp = n => Math.max(0, Math.min(1, n));
-  function render(now) {
-    frame = 0;
-    if (reduced.matches) {
-      current = 0; previous = 0;
-      title.style.removeProperty('--archive-scroll-progress');
-      return;
-    }
-    const rect = title.getBoundingClientRect();
-    const start = window.innerHeight * .42;
-    const end = -rect.height * .25;
-    const p = clamp((start - rect.top) / Math.max(1, start - end));
-    const target = 1.6 * p * p * (3 - 2 * p);
-    const dt = previous ? Math.min(48, now - previous) : 16;
-    previous = now;
-    current += (target - current) * (1 - Math.exp(-dt / 90));
-    if (Math.abs(target - current) < .001) current = target;
-    title.style.setProperty('--archive-scroll-progress', current.toFixed(4));
-    if (current !== target) frame = requestAnimationFrame(render);
-    else previous = 0;
-  }
-  const schedule = () => { if (!frame) frame = requestAnimationFrame(render); };
-  window.addEventListener('scroll', schedule, {passive:true});
-  window.addEventListener('resize', schedule, {passive:true});
-  window.addEventListener('pageshow', schedule);
-  if (reduced.addEventListener) reduced.addEventListener('change', schedule);
+  const schedule=()=>{if(!frame) frame=requestAnimationFrame(render)};
+  window.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('resize',schedule,{passive:true});
+  window.addEventListener('pageshow',schedule);
+  if(reduced.addEventListener) reduced.addEventListener('change',schedule);
   schedule();
 })();
 </script>
