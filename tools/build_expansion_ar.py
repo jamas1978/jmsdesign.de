@@ -85,7 +85,7 @@ def case(s,page):
     tags=s.select_one(".capability-tags")
     ui.setmany(tags.select("span"),d["tags"])
     ui.settext(s.select_one(".project-topline span"),d["n"]+" / "+d["brand"])
-    ui.meta(s,d["brand"]+" — JMS Projecten",d["p"][1])
+    ui.meta(s,d["brand"]+" — JMS أعمال مختارة",d["p"][1])
     source=ui.soup_file(ROOT/"en"/page)
     ui.case_page(s,LANG,page,source)
     credit=s.select_one(".media-credit")
