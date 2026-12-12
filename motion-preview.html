@@ -46,9 +46,6 @@
   #approach-title.approach-ready:not(.approach-resolved) .approach-final {opacity:0}
   #approach-title.approach-ready:not(.approach-answered) .approach-clear {opacity:0}
   #approach-title.approach-answered .approach-clear {animation:approach-answer-in .48s ease-out both !important}
-  #approach-title.approach-answered .approach-complex {
-    translate:calc(var(--out-x,0em) * var(--approach-exit,0)) calc(-.12em * var(--approach-exit,0));
-  }
 }
 </style>
 </head>
@@ -66,7 +63,7 @@
     </nav>
     <div class="header-controls">
     <a class="availability" href="/en/contact" aria-label="Open to in-house roles and projects"><span class="availability-dot" aria-hidden="true"></span>Open to in-house roles and projects</a>
-    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=12" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=12" lang="de" hreflang="de">DE</a></nav>
+    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=13" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=13" lang="de" hreflang="de">DE</a></nav>
     <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu" data-label-open="Open navigation" data-label-close="Close navigation">
       <span></span>
       <span></span>
@@ -287,7 +284,7 @@
     <section id="approach" class="capabilities section-shell">
       <div class="section-head reveal">
         <p class="eyebrow">How I work</p>
-        <h2 id="approach-title" aria-label="The more complex the challenge, the clearer the idea."><span class="approach-word approach-complex" style="--out-x:-0.72em"><span class="approach-final">The</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:0.64em"><span class="approach-final">more</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:-0.44em"><span class="approach-final">complex</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:0.76em"><span class="approach-final">the</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:0.55em"><span class="approach-final">challenge,</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the idea.</span></h2>
+        <h2 id="approach-title" aria-label="The more complex the challenge, the clearer the idea."><span class="approach-word approach-complex"><span class="approach-final">The</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex"><span class="approach-final">more</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex"><span class="approach-final">complex</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex"><span class="approach-final">the</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex"><span class="approach-final">challenge,</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the idea.</span></h2>
         <p class="section-copy">I clarify what the audience needs to understand, develop distinct creative routes and agree on a direction with the people responsible for the brief. Then I guide the team through delivery.</p>
       </div>
       <div class="cap-list">
@@ -359,7 +356,6 @@
   if(!title || !('IntersectionObserver' in window)) return;
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
   if(reduced.matches) return;
-  const clamp=n=>Math.max(0,Math.min(1,n));
   const words=[...title.querySelectorAll('.approach-complex')];
   const cells=[];
   for(const word of words){
@@ -385,10 +381,10 @@
       c.cell.style.width=Math.max(1,r.width)+'px';
     }
   }
-  let frame=0, startedAt=null, current=0, last=0, observer;
+  let frame=0, startedAt=null, observer;
   const alphabet='abcdefghijklmnopqrstuvwxyz';
   const narrow='iljtf';const wide='mwobdgq';
-  const finish=1800, answerAt=2030, exitAt=2800;
+  const finish=1800, answerAt=2030;
   function glyph(c,n,step){
     if(c.ch===',') return ['.',':',','][Math.abs(n*3+step*7)%3];
     let pool=narrow.includes(c.ch.toLowerCase())?narrow:wide.includes(c.ch.toLowerCase())?wide:alphabet;
@@ -413,15 +409,7 @@
     if(elapsed<finish)updateLetters(elapsed);
     else title.classList.add('approach-resolved');
     if(elapsed>=answerAt)title.classList.add('approach-answered');
-    const rect=title.getBoundingClientRect(), vh=window.innerHeight;
-    const p=clamp((vh*.68-rect.bottom)/Math.max(1,vh*.56));
-    const gate=clamp((elapsed-exitAt)/300);
-    const target=p*p*(3-2*p)*gate;
-    const dt=last?Math.min(48,now-last):16;
-    last=now;current+=(target-current)*(1-Math.exp(-dt/105));
-    if(Math.abs(target-current)<.001)current=target;
-    title.style.setProperty('--approach-exit',current.toFixed(4));
-    if(elapsed<exitAt+300 || current!==target) frame=requestAnimationFrame(render);else last=0;
+    if(elapsed<answerAt) frame=requestAnimationFrame(render);
   }
   const schedule=()=>{if(!frame&&startedAt!==null)frame=requestAnimationFrame(render)};
   measure();updateLetters(0);title.classList.add('approach-ready');
@@ -431,12 +419,10 @@
     measure();startedAt=performance.now();observer.disconnect();schedule();
   },{threshold:.18});
   observer.observe(title);
-  window.addEventListener('scroll',schedule,{passive:true});
-  window.addEventListener('resize',()=>{if(!title.classList.contains('approach-resolved'))measure();schedule()},{passive:true});
-  window.addEventListener('pageshow',schedule);
+  window.addEventListener('resize',()=>{if(!title.classList.contains('approach-resolved'))measure()},{passive:true});
   if(document.fonts)document.fonts.ready.then(()=>{if(!title.classList.contains('approach-resolved'))measure()});
   if(reduced.addEventListener)reduced.addEventListener('change',()=>{
-    if(reduced.matches){observer.disconnect();title.classList.remove('approach-ready','approach-resolved','approach-answered');title.style.removeProperty('--approach-exit');startedAt=null}
+    if(reduced.matches){observer.disconnect();title.classList.remove('approach-ready','approach-resolved','approach-answered');startedAt=null}
   });
 })();
 </script>
