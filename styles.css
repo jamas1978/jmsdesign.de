@@ -902,7 +902,7 @@ h1,h2,h3,.type-h1,.type-h2,.type-h3,.experience-tile__client {
 .case-proof {margin-top:var(--space-6);gap:var(--space-2) var(--space-4)}
 .case-cap .case-copy>p:not(.case-client),.case-cap .case-proof {opacity:1}
 .case-cap .case-link-icon-tile {padding:0;background:transparent}
-.case-cap .case-link .external-icon {background:currentColor}
+.case-cap .case-link[href] .external-icon {background:#fff}
 .experience-strip {gap:clamp(var(--space-4),2vw,var(--space-5));padding-block:clamp(var(--space-5),3vw,var(--space-7))}
 .experience-metrics li {gap:var(--space-1)}
 .project-deck {margin-top:var(--space-6)}
