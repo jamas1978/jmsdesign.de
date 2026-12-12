@@ -18,7 +18,7 @@ export async function onRequest({request,env,next}) {
     const response=await env.ASSETS.fetch(new Request(new URL("/i18n-ready.json",url)));
     if(response.ok) {
       const manifest=await response.json();
-      if(Array.isArray(manifest.languages)) supported=[...BASE,...manifest.languages.filter(x=>["es","fr","it","pt","ja","zh"].includes(x))];
+      if(Array.isArray(manifest.languages)) supported=[...BASE,...manifest.languages.filter(x=>["es","fr","it","pt","ja","zh","nl","ar","ko","hi"].includes(x))];
     }
   } catch {}
   const lang=choose(request.headers.get("Accept-Language")||"",supported,request.headers.get("Cookie")||"");

@@ -7,7 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 BASE="https://jmsdesign.de"
-LANGS={"de":"de-DE","en":"en-GB","es":"es-ES","fr":"fr-FR","it":"it-IT","pt":"pt-PT","ja":"ja-JP","zh":"zh-CN"}
+LANGS={"de":"de-DE","en":"en-GB","es":"es-ES","fr":"fr-FR","it":"it-IT","pt":"pt-PT","ja":"ja-JP","zh":"zh-CN","nl":"nl-NL","ar":"ar-SA","ko":"ko-KR","hi":"hi-IN"}
 PAGES=("","contact","cases/audi","cases/qvest","cases/cap-anamur","cases/mini","cases/lanxess","cases/metro")
 UA="Mozilla/5.0 (compatible; JMSDesignReleaseCheck/1.0; +https://jmsdesign.de/)"
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -39,7 +39,7 @@ def redirect(accept,expected,cookie=""):
 def attempt():
     for lang in LANGS: check_page(lang,"")
     for lang,accept in LANGS.items():redirect(accept,lang)
-    redirect("ko-KR","en");redirect("ja-JP","de","jms_lang=de")
+    redirect("ru-RU","en");redirect("ja-JP","de","jms_lang=de")
 def main():
     deadline=time.monotonic()+240
     while True:
@@ -51,5 +51,5 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         jobs=[pool.submit(check_page,l,p) for l in LANGS for p in PAGES if p]
         for j in concurrent.futures.as_completed(jobs):j.result()
-    print("All 64 live pages and automatic redirects verified.")
+    print("All 96 live pages and automatic redirects verified.")
 if __name__=="__main__":main()

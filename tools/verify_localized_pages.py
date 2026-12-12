@@ -6,7 +6,7 @@ import subprocess
 from urllib.parse import urlsplit,unquote
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
-LANGS=("de","en","es","fr","it","pt","ja","zh")
+LANGS=("de","en","es","fr","it","pt","ja","zh","nl","ar","ko","hi")
 CASES=("audi","qvest","cap-anamur","mini","lanxess","metro")
 PAGES=("index.html","contact.html",*(f"cases/{p}.html" for p in CASES))
 BASE="https://jmsdesign.de"
@@ -59,5 +59,5 @@ def check():
                 require(s.body.get_text(" ",strip=True)==b.body.get_text(" ",strip=True),"existing visible content changed")
             print("Checked",key)
     if errors: raise SystemExit("\n".join(errors))
-    print("All 64 portfolio pages passed static checks.")
+    print("All 96 portfolio pages passed static checks.")
 if __name__=="__main__":check()
