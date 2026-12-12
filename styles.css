@@ -281,7 +281,7 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 /* Mobility and METRO campaigns */
 .case-lanxess{background:#e2e6df;color:#17161b}
 .case-metro{background:#002069;color:#fff}
-.case-metro .case-link .external-icon{background:#fef100}
+.case-metro .case-link[href] .external-icon{background:#fef100}
 .case-lanxess-page{--case-accent:#c51a32}
 .case-metro-page{--case-accent:#353184}
 .case-lanxess-page .project-title em,.case-metro-page .project-title em{font-style:normal;color:var(--case-accent)}
