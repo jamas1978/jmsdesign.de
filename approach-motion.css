@@ -1,0 +1,13 @@
+/* Editorial split-flap: fixed glyph positions, no decorative display housing. */
+#approach-title .approach-word {display:inline-block;vertical-align:baseline;position:relative}
+#approach-title .approach-idea {color:var(--pink)}
+#approach-title .approach-letter-layer {display:none}
+#approach-title .approach-letter {position:absolute;top:0;bottom:0;text-align:center;perspective:4em;white-space:nowrap;pointer-events:none}
+#approach-title .approach-flap {display:block;transform-origin:50% 50%;backface-visibility:hidden}
+@keyframes approach-answer-in {from {opacity:0} to {opacity:1}}
+@media (prefers-reduced-motion:no-preference) {
+  #approach-title.approach-ready:not(.approach-resolved) .approach-letter-layer {display:block;position:absolute;inset:0;pointer-events:none}
+  #approach-title.approach-ready:not(.approach-resolved) .approach-final {opacity:0}
+  #approach-title.approach-ready:not(.approach-answered) .approach-clear {opacity:0}
+  #approach-title.approach-answered .approach-clear {animation:approach-answer-in .48s ease-out both !important}
+}
