@@ -34,17 +34,39 @@
   <meta property="og:locale:alternate" content="de_DE">
 <style id="approach-motion-preview">
 
-/* Complexity to clarity — scroll-driven, without changing text flow. */
+/* Complexity → structure → focus. Independent word transforms preserve text flow. */
 #approach-title .approach-word {display:inline-block;vertical-align:baseline}
 #approach-title .approach-idea {color:var(--pink)}
+@keyframes approach-organize {
+  0%, 15% {transform:translate3d(var(--dx),var(--dy),0) rotate(var(--angle));opacity:.72}
+  72% {transform:translate3d(calc(var(--dx) * -.05),0,0) rotate(0deg);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+  100% {transform:translate3d(0,0,0) rotate(0deg);opacity:1}
+}
+@keyframes approach-clarity {
+  0% {transform:translate3d(0,.32em,0);opacity:0}
+  100% {transform:translate3d(0,0,0);opacity:1}
+}
+@keyframes approach-focus {
+  0% {transform:translate3d(0,.32em,0) scale(.92);opacity:0}
+  100% {transform:translate3d(0,0,0) scale(1);opacity:1}
+}
 @media (prefers-reduced-motion:no-preference) {
-  #approach-title.approach-ready .approach-complex {
-    transform:translate3d(calc(var(--dx) * var(--disorder,0) + var(--dx) * var(--approach-exit,0)),calc(var(--dy) * var(--disorder,0) + var(--dy) * var(--approach-exit,0) * .22),0)
-      rotate(calc(var(--angle) * var(--disorder,0)));
+  #approach-title.approach-ready:not(.approach-played) .approach-complex {
+    transform:translate3d(var(--dx),var(--dy),0) rotate(var(--angle));opacity:.72;
   }
-  #approach-title.approach-ready .approach-clear {
-    transform:translate3d(0,calc(.12em * var(--clarity-offset,0)),0);
-    opacity:calc(1 - .30 * var(--clarity-offset,0));
+  #approach-title.approach-ready:not(.approach-played) .approach-clear {
+    transform:translate3d(0,.32em,0);opacity:0;
+  }
+  #approach-title.approach-played .approach-complex {
+    animation:approach-organize 1.5s cubic-bezier(.24,.68,.26,1) var(--delay,0s) both !important;
+    translate:calc(var(--out-x,0em) * var(--approach-exit,0)) calc(-.12em * var(--approach-exit,0));
+  }
+  #approach-title.approach-played .approach-clear {
+    animation:approach-clarity .95s cubic-bezier(.18,.72,.24,1) 1.03s both !important;
+  }
+  #approach-title.approach-played .approach-idea {
+    animation:approach-focus 1.02s cubic-bezier(.18,.72,.24,1) 1.37s both !important;
+    transform-origin:left center;
   }
 }
 </style>
@@ -63,7 +85,7 @@
     </nav>
     <div class="header-controls">
     <a class="availability" href="/en/contact" aria-label="Open to in-house roles and projects"><span class="availability-dot" aria-hidden="true"></span>Open to in-house roles and projects</a>
-    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=9" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=9" lang="de" hreflang="de">DE</a></nav>
+    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=10" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=10" lang="de" hreflang="de">DE</a></nav>
     <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu" data-label-open="Open navigation" data-label-close="Close navigation">
       <span></span>
       <span></span>
@@ -284,7 +306,7 @@
     <section id="approach" class="capabilities section-shell">
       <div class="section-head reveal">
         <p class="eyebrow">How I work</p>
-        <h2 id="approach-title"><span class="approach-word approach-complex" style="--dx:-.12em;--dy:-.13em;--angle:-2deg">The</span> <span class="approach-word approach-complex" style="--dx:.13em;--dy:.13em;--angle:1.8deg">more</span> <span class="approach-word approach-complex" style="--dx:-.07em;--dy:-.11em;--angle:-1.6deg">complex</span> <span class="approach-word approach-complex" style="--dx:.07em;--dy:.17em;--angle:1.5deg">the</span> <span class="approach-word approach-complex" style="--dx:-.09em;--dy:-.09em;--angle:-1.4deg">challenge,</span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the</span> <span class="approach-word approach-clear approach-idea">idea.</span></h2>
+        <h2 id="approach-title"><span class="approach-word approach-complex" style="--dx:.36em;--dy:-.30em;--angle:-7deg;--out-x:-.72em;--delay:0.000s">The</span> <span class="approach-word approach-complex" style="--dx:-.27em;--dy:.33em;--angle:7deg;--out-x:.64em;--delay:0.085s">more</span> <span class="approach-word approach-complex" style="--dx:.30em;--dy:-.24em;--angle:-6deg;--out-x:-.44em;--delay:0.170s">complex</span> <span class="approach-word approach-complex" style="--dx:-.32em;--dy:.31em;--angle:6deg;--out-x:.76em;--delay:0.255s">the</span> <span class="approach-word approach-complex" style="--dx:-.18em;--dy:-.32em;--angle:-7deg;--out-x:.55em;--delay:0.340s">challenge,</span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the idea.</span></h2>
         <p class="section-copy">I clarify what the audience needs to understand, develop distinct creative routes and agree on a direction with the people responsible for the brief. Then I guide the team through delivery.</p>
       </div>
       <div class="cap-list">
@@ -352,44 +374,46 @@
 <script src="/hero-scroll.js?v=261212-live-01" defer></script>
 <script id="approach-scroll-preview">
 (() => {
-  const title = document.getElementById('approach-title');
-  if (!title) return;
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const clamp = n => Math.max(0, Math.min(1,n));
-  const ease = n => n*n*(3-2*n);
-  let frame=0, progress=null, exitProgress=null, last=0;
+  const title=document.getElementById('approach-title');
+  if(!title || !('IntersectionObserver' in window)) return;
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(reduced.matches) return;
+  const clamp=n=>Math.max(0,Math.min(1,n));
+  let frame=0, startedAt=null, current=0, last=0;
   function render(now) {
     frame=0;
-    if (reduced.matches) {
-      title.classList.remove('approach-ready');
-      progress=null; exitProgress=null; last=0;
-      title.style.removeProperty('--approach-exit');
-      return;
+    if(reduced.matches) {
+      current=0; last=0; title.style.removeProperty('--approach-exit'); return;
     }
-    const rect=title.getBoundingClientRect();
-    const vh=window.innerHeight;
-    const target=clamp((vh*.94-rect.top)/Math.max(1,vh*.52));
-    // Leave a calm interval after the words have aligned, then reprise motion.
-    const exitTarget=clamp((vh*.30-rect.top)/Math.max(1,vh*.30+rect.height*.25));
+    if(startedAt===null) return;
+    const rect=title.getBoundingClientRect(), vh=window.innerHeight;
+    const p=clamp((vh*.68-rect.bottom)/Math.max(1,vh*.56));
+    const gate=clamp((now-startedAt-2250)/300);
+    const target=p*p*(3-2*p)*gate;
     const dt=last?Math.min(48,now-last):16;
     last=now;
-    const damping=1-Math.exp(-dt/105);
-    progress=progress===null?target:progress+(target-progress)*damping;
-    exitProgress=exitProgress===null?exitTarget:exitProgress+(exitTarget-exitProgress)*damping;
-    if(Math.abs(exitTarget-exitProgress)<.001) exitProgress=exitTarget;
-    if(Math.abs(target-progress)<.001) progress=target;
-    title.style.setProperty('--disorder',(1-ease(clamp(progress/.76))).toFixed(4));
-    title.style.setProperty('--clarity-offset',(1-ease(clamp((progress-.25)/.75))).toFixed(4));
-    title.style.setProperty('--approach-exit',(1.8*ease(exitProgress)).toFixed(4));
-    title.classList.add('approach-ready');
-    if(progress!==target||exitProgress!==exitTarget) frame=requestAnimationFrame(render); else last=0;
+    current+=(target-current)*(1-Math.exp(-dt/105));
+    if(Math.abs(target-current)<.001) current=target;
+    title.style.setProperty('--approach-exit',current.toFixed(4));
+    if(current!==target || (gate<1 && p>0)) frame=requestAnimationFrame(render); else last=0;
   }
   const schedule=()=>{if(!frame) frame=requestAnimationFrame(render)};
+  const observer=new IntersectionObserver(entries=>{
+    if(!entries.some(entry=>entry.isIntersecting)) return;
+    if(reduced.matches) {title.classList.remove('approach-ready');observer.disconnect();return}
+    startedAt=performance.now();
+    title.classList.add('approach-played');
+    observer.disconnect();schedule();
+  },{threshold:.18});
+  title.classList.add('approach-ready');
+  observer.observe(title);
   window.addEventListener('scroll',schedule,{passive:true});
   window.addEventListener('resize',schedule,{passive:true});
   window.addEventListener('pageshow',schedule);
-  if(reduced.addEventListener) reduced.addEventListener('change',schedule);
-  schedule();
+  if(reduced.addEventListener) reduced.addEventListener('change',()=>{
+    if(reduced.matches) {observer.disconnect();title.classList.remove('approach-ready','approach-played');startedAt=null;}
+    schedule();
+  });
 })();
 </script>
 </body></html>
