@@ -5,13 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jan Marko Schneider | Creative Lead in Cologne</title>
   <link rel="canonical" href="https://jmsdesign.de/en/">
-  <style>
-    /* Do not paint the language fallback during normal redirection. */
-    body { visibility: hidden; animation: show-fallback 0s 5s forwards; }
-    @keyframes show-fallback { to { visibility: visible; } }
-  </style>
-  <script>window.location.replace("/en/");</script>
-  <meta http-equiv="refresh" content="0;url=/en/">
+  <style>body{visibility:hidden;animation:show-fallback 0s 5s forwards}@keyframes show-fallback{to{visibility:visible}}</style>
+  <script>
+    (async function(){
+      const base=["en","de"]; let supported=base;
+      const cookie=document.cookie.match(/(?:^|;\s*)jms_lang=(en|de)(?:;|$)/);
+      const prefs=navigator.languages?.length?navigator.languages:[navigator.language||"en"];
+      if(!cookie && !base.includes(prefs[0].toLowerCase().split("-")[0])){
+        try {
+          const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),1200);
+          try {
+            const response=await fetch("/i18n-ready.json",{signal:controller.signal});
+            if(response.ok){const m=await response.json();if(Array.isArray(m.languages))supported=[...base,...m.languages.filter(x=>["es","fr","it","pt","ja","zh"].includes(x))];}
+          } finally {clearTimeout(timer);}
+        } catch {}
+      }
+      const lang=cookie?cookie[1]:prefs.map(x=>x.toLowerCase().split("-")[0]).find(x=>supported.includes(x))||"en";
+      location.replace("/"+lang+"/"+location.search+location.hash);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=/en/"></noscript>
 </head>
 <body>
   <p>Jan Marko Schneider · Creative Lead &amp; Creative Director</p>

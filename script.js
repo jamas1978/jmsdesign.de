@@ -128,3 +128,11 @@ if (header) {
   window.addEventListener('pageshow', schedule);
   positionCaptions();
 })();
+
+
+// Remember an explicit language choice; the automatic root redirect uses it.
+document.addEventListener("click", (event) => {
+  const link=event.target.closest?.(".language-switch a[hreflang]");
+  const lang=link?.getAttribute("hreflang");
+  if(lang==="en"||lang==="de") document.cookie="jms_lang="+lang+"; Path=/; Max-Age=31536000; SameSite=Lax; Secure";
+});
