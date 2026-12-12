@@ -72,3 +72,10 @@
     animation:archive-dot-reveal .85s cubic-bezier(.18,.72,.24,1) .8s both !important;
   }
 }
+
+/* Archive scroll reprise: words drift apart as the heading leaves the viewport. */
+@media (prefers-reduced-motion:no-preference) {
+  #archive-title.archive-motion-played .archive-motion-word {
+    translate:calc(var(--archive-travel) * var(--archive-scroll-progress,0)) 0;
+  }
+}
