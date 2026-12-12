@@ -3,7 +3,7 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 const root = process.cwd();
 const walk = d => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d,e.name)) : [join(d,e.name)]);
-const pages = ['de','en'].flatMap(walk).filter(p => p.endsWith('.html'));
+const pages = ['de','en','es','fr','it','pt','ja','zh','nl','ar','ko','hi'].flatMap(walk).filter(p => p.endsWith('.html'));
 const errors = [];
 const versions = { css: new Set(), js: new Set() };
 const report = (page, message) => errors.push(page + ': ' + message);

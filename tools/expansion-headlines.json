@@ -1,0 +1,58 @@
+{
+  "ar": {
+    "dir": "rtl",
+    "hero": [
+      "أفكار وأنظمة",
+      "وقصص لعلامات تجارية",
+      "تواكب التغيير."
+    ],
+    "motion": "تواكب التغيير",
+    "approach": [
+      "كلما ازدادت التحديات تعقيدًا،",
+      "ازدادت الفكرة وضوحًا."
+    ],
+    "animationUnit": "word"
+  },
+  "ko": {
+    "dir": "ltr",
+    "hero": [
+      "아이디어와 시스템,",
+      "그리고 이야기.",
+      "변화하는 브랜드를 위해."
+    ],
+    "motion": "변화하는",
+    "approach": [
+      "과제가 복잡할수록",
+      "아이디어는 더 명확하게."
+    ],
+    "animationUnit": "syllable"
+  },
+  "hi": {
+    "dir": "ltr",
+    "hero": [
+      "विचार, प्रणालियाँ",
+      "और कहानियाँ,",
+      "आगे बढ़ते ब्रांडों के लिए।"
+    ],
+    "motion": "आगे बढ़ते",
+    "approach": [
+      "चुनौती जितनी जटिल,",
+      "विचार उतना स्पष्ट।"
+    ],
+    "animationUnit": "word"
+  },
+  "nl": {
+    "dir": "ltr",
+    "hero": [
+      "Ideeën, systemen",
+      "en verhalen voor",
+      "merken in beweging."
+    ],
+    "motion": "in beweging",
+    "approach": [
+      "Hoe complexer de uitdaging,",
+      "hoe helderder het idee."
+    ],
+    "animationUnit": "letter"
+  }
+}

@@ -5,7 +5,7 @@ import threading
 import re
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
-LANGS=("es","fr","it","pt","ja","zh")
+LANGS=("es","fr","it","pt","ja","zh","nl","ar","ko","hi")
 CASES=("audi","qvest","cap-anamur","mini","lanxess","metro")
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self,*args,**kwargs):super().__init__(*args,directory=str(ROOT),**kwargs)

@@ -1,0 +1,235 @@
+{
+  "ui": [
+    "Projecten",
+    "Profiel",
+    "Contact",
+    "Bekijk project",
+    "Hoofdnavigatie",
+    "Mobiele navigatie",
+    "Taalkeuze",
+    "Menu openen",
+    "Menu sluiten",
+    "Footernavigatie",
+    "JMS — Home",
+    "Open voor inhousefuncties en geselecteerde projecten",
+    "Juridische informatie (EN)",
+    "Privacyverklaring (EN)",
+    "Werkervaring en geselecteerde merken",
+    "Geselecteerde merken",
+    "Projectomvang",
+    "Terug naar projecten",
+    "Naar boven ↑"
+  ],
+  "home": {
+    "title": "Jan Marko Schneider | Creative Lead in Keulen",
+    "desc": "Creative Lead en Creative Director in Keulen, gespecialiseerd in merken, bedrijfscommunicatie en geïntegreerde campagnes. Projecten voor Audi, QVEST en Cap Anamur.",
+    "kicker": "Creative Director · Keulen",
+    "metrics": [
+      "jaar werkervaring",
+      "jaar samenwerking met Palmer Hargreaves",
+      "merkprojecten"
+    ],
+    "meta": [
+      [
+        "Management- en bedrijfscommunicatie",
+        "Creative Director (freelance)"
+      ],
+      [
+        "Uitrol en implementatie van de merkidentiteit",
+        "Creative Consultant"
+      ],
+      [
+        "Non-profit- en donatiecampagne",
+        "Creative Direction"
+      ],
+      [
+        "Internationale campagneontwikkeling en -adaptatie",
+        "Creative Concept & Art Direction"
+      ],
+      [
+        "Awarenesscampagne rond mobiliteit",
+        "Creative Concept & Art Direction"
+      ],
+      [
+        "B2B-promoties en formatontwikkeling",
+        "Senior Art Director"
+      ]
+    ],
+    "tags": [
+      [
+        "Creative Direction",
+        "Managementcommunicatie",
+        "Corporate social media"
+      ],
+      [
+        "Merkimplementatie",
+        "Designsysteem",
+        "Illustratiestijl"
+      ],
+      [
+        "Campagneontwerp",
+        "Non-profit",
+        "Print"
+      ],
+      [
+        "Art Direction",
+        "Internationale campagne",
+        "Automotive"
+      ],
+      [
+        "Campagneontwikkeling",
+        "Art Direction",
+        "B2B"
+      ],
+      [
+        "B2B-communicatie",
+        "Campagneontwikkeling",
+        "Formatontwikkeling"
+      ]
+    ],
+    "proof": [
+      "Bureau",
+      "Opdrachtgever",
+      "Implementatie aan klantzijde",
+      "Directe samenwerking met de opdrachtgever"
+    ],
+    "fig": [
+      "Bedrijfs- en managementcommunicatie",
+      "Identiteit → Toepassing → Consistentie",
+      "Hoop geven.",
+      "The Other MINI.",
+      "Awarenesscampagne rond mobiliteit",
+      "The Chefs’ Choice",
+      "Product- en B2B-communicatie",
+      "Premium Selection · Campagne voor gecertificeerde occasions",
+      "AYANGO · Campagneontwerp",
+      "Redactioneel ontwerp · Art Direction"
+    ],
+    "archive": [
+      "01 / Automotive · 2021",
+      "02 / Technologie · 2021",
+      "03 / Financiële dienstverlening · 2026",
+      "04 / B2B-technologie",
+      "05 / Gezondheidszorg"
+    ],
+    "roles": [
+      "Senior Art Director · Campagneontwikkeling",
+      "Concept · Managementcommunicatie",
+      "Merkimplementatie · Advies",
+      "Creatieve ontwikkeling · Informatieontwerp",
+      "Art Direction · Patiëntencommunicatie"
+    ],
+    "profile": [
+      "Creative Director (freelance)",
+      "Creative Consultant (freelance)",
+      "Senior Art Director (freelance)",
+      "Senior Art Director (freelance)",
+      "Art Director"
+    ],
+    "contact": [
+      "Interesse in een samenwerking?",
+      "Laten we kennismaken.",
+      "Meer contactmogelijkheden"
+    ],
+    "alt": [
+      "Audi-projecten: managementcommunicatie, jaarlijkse persconferentie en corporate social media",
+      "Toepassingen van de QVEST-merkidentiteit op logo’s, sociale media en merkmiddelen",
+      "Donatiecampagne van Cap Anamur met de Duitse slogan Hoffnung spenden (Hoop geven)",
+      "MINI Clubman-lanceringscampagne met The Other Entrance en The Other Flexibility",
+      "LANXESS — awarenesscampagne rond mobiliteit",
+      "METRO / HORECA Select — The Chefs’ Choice op poster, flyer en brochure",
+      "Productcommunicatie voor Miele Professional Cube en Cube X",
+      "BMW Premium Selection-campagne: een rode peper tussen groene pepers",
+      "Bayer AYANGO-campagne: twee bananen vormen een hart, met de slogan Protect what you love",
+      "Communicatie voor Wella Koleston Perfect"
+    ]
+  },
+  "contact": {
+    "location": "Keulen · Duitsland",
+    "title": [
+      "Laten we ",
+      "kennismaken."
+    ],
+    "intro": "Ik werk vanuit Keulen en sta open voor inhousefuncties op het gebied van merken en communicatie, en voor geselecteerde creatieve projecten.",
+    "labels": [
+      "E-mail",
+      "Telefoon",
+      "Studio",
+      "Netwerk"
+    ],
+    "heads": [
+      "Mail me.",
+      "Bel me.",
+      "JMS Design.",
+      "LinkedIn."
+    ],
+    "country": "Duitsland",
+    "view": "Bekijk profiel"
+  },
+  "caseAlt": [
+    "Overzicht van Audi-bedrijfscommunicatie",
+    "Kleurtoepassingen van het QVEST-logo binnen de nieuwe merkidentiteit",
+    "Cap Anamur-campagne met de Duitse slogan Hoffnung spenden (Hoop geven)",
+    "MINI Clubman-lanceringsbeeld The Other Entrance",
+    "Overzicht van de LANXESS-mobiliteitscampagne",
+    "HORECA Select The Chefs’ Choice-campagne op poster, flyer en brochure in een professionele keuken"
+  ],
+  "head": [
+    "Geselecteerde projecten",
+    "Creatieve leiding voor |Audi",
+    "Een huisstijl |voor de dagelijkse praktijk",
+    "|Hoop| geven.",
+    "The |Other| MINI.",
+    "Het onzichtbare |zichtbaar maken.",
+    "Communicatie voor |de professionele horeca.",
+    "Meer werk",
+    "Begrijpen",
+    "Terugbrengen tot de kern",
+    "Ontwikkelen",
+    "Profiel"
+  ],
+  "tiles": [
+    "Van idee tot campagne.",
+    "AI begrijpelijk maken.",
+    "Een merk in de dagelijkse praktijk.",
+    "Complexiteit helder overbrengen.",
+    "Richting geven met design."
+  ],
+  "p": [
+    "Creative Director &amp; Creative Lead op het snijvlak van <strong>merken, bedrijfscommunicatie en geïntegreerde campagnes.</strong>",
+    "<span>Creatieve leiding</span><span>Campagnes voor internationale markten</span>",
+    "Creatieve leiding, merkimplementatie en geïntegreerde campagnes.",
+    null,
+    "Bij Palmer Hargreaves was ik verantwoordelijk voor de creatieve richting van de bedrijfs- en managementcommunicatie van Audi. Ik gaf vakinhoudelijk leiding aan het creatieve team en presenteerde concepten rechtstreeks aan Audi.",
+    null,
+    "Aan klantzijde vertaalde ik de nieuwe huisstijl naar presentaties en digitale formats. Voor onderwerpen als Applied AI en verandermanagement ontwikkelde ik een eigen illustratiestijl.",
+    null,
+    "In directe samenwerking met Cap Anamur ontwikkelde ik een donatiecampagne die één talig idee vertaalt naar vijf boodschappen.",
+    null,
+    "Ontwikkeling van de MINI Clubman-campagne en internationale adaptatie, onder meer voor markten in het Caribisch gebied, Afrika en de Golfregio.",
+    null,
+    "Samen met Liquid Campaign ontwikkelde ik het visuele campagneconcept, van het key visual van de groene stad tot campagnebeelden, bijzondere formats en uitvoering.",
+    null,
+    "Zelfstandige conceptontwikkeling en vormgeving van nieuwe manieren om het HORECA Select-assortiment onder de aandacht te brengen, van mailings en winkelcampagnes tot gerichte promoties.",
+    "Aanvullende projectervaring",
+    "Geselecteerde projecten uit uiteenlopende sectoren. Klap de projecten open voor meer over mijn creatieve verantwoordelijkheid, conceptontwikkeling en uitvoering.",
+    "Ik ontwikkelde de campagne en het samengestelde voertuigbeeld zelfstandig en stemde de creatieve richting rechtstreeks af met het accountteam. Van concept tot visuele uitvoering droeg ik de ontwerpverantwoordelijkheid.",
+    "Voor een SAP TechEd-presentatie over Enterprise AI was ik verantwoordelijk voor het concept, de verhaallijn en de visuele vormgeving.",
+    "In directe samenwerking met Pensionskasse Rundfunk pas ik de bestaande huisstijl toe op uiteenlopende communicatiemiddelen, breid ik toepassingsrichtlijnen uit en adviseer ik over ontwerpvraagstukken.",
+    "Samen met Palmer Hargreaves werkte ik mee aan de creatieve en inhoudelijke ontwikkeling van technologiecommunicatie, waaronder infographics en visuele uitwerking in verschillende formats.",
+    "In opdracht van antwerpes was ik verantwoordelijk voor het ontwerp van informatiemiddelen voor patiënten en hun naasten. Ik vertaalde redactioneel voorbereide medische inhoud naar heldere en begrijpelijke communicatie.",
+    "Mijn werkwijze",
+    "Ik bepaal eerst wat de doelgroep moet begrijpen, ontwikkel verschillende creatieve invalshoeken en stem de richting af met de verantwoordelijken. Daarna begeleid ik het team bij de uitvoering.",
+    "Doel, doelgroep en randvoorwaarden helder krijgen voordat een oplossing wordt ontwikkeld.",
+    "Hoofd- en bijzaken onderscheiden, invalshoeken afwegen en een duidelijke creatieve richting bepalen.",
+    "Mensen en disciplines samenbrengen, de creatieve richting bepalen en kwaliteit en consistentie bewaken van idee tot uitvoering.",
+    "Ik werk al meer dan 25 jaar in merk- en bedrijfscommunicatie, zowel in bureauteams als rechtstreeks met bedrijven. Ik ontwikkel campagneconcepten en visuele systemen voor complexe onderwerpen en zorg voor samenhang tussen de verschillende formats.",
+    "Ik bepaal de creatieve richting, bespreek voorstellen met opdrachtgevers en breng ontwerp, copywriting en redactie samen. Tijdens de uitvoering blijf ik dicht bij het werk, geef ik concrete feedback en neem ik de nodige beslissingen.",
+    "Geselecteerde werkervaring",
+    "Sectorervaring",
+    "Automotive · Gezondheidszorg en life sciences · Industrie · Technologie · Consumentenmerken",
+    "Ervaring met de ontwikkeling en vormgeving van geïntegreerde communicatie, ook voor producten die uitleg vragen en complexe vakinhoudelijke onderwerpen.",
+    "Creative Director · Creative Lead<br/>Merk- en bedrijfscommunicatie · Keulen",
+    null
+  ]
+}
