@@ -1,0 +1,46 @@
+/* Motion experiment — only the closing phrase of the homepage hero.
+   The invisible measurement span reserves the final width throughout. */
+.hero-motion-phrase {
+  position:relative;
+  display:inline-block;
+  vertical-align:baseline;
+  white-space:nowrap;
+  max-width:100%;
+}
+.hero-motion-measure {visibility:hidden;user-select:none}
+.hero-motion-text {
+  position:absolute;
+  inset:0 auto auto 0;
+  white-space:nowrap;
+  letter-spacing:inherit;
+}
+@keyframes hero-phrase-tracking {
+  0% {
+    transform:translateX(100vw);
+    letter-spacing:.16em;
+    animation-timing-function:cubic-bezier(.16,.76,.28,1);
+  }
+  36% {
+    transform:translateX(0);
+    letter-spacing:.10em;
+    animation-timing-function:cubic-bezier(.36,.02,.28,1);
+  }
+  57% {
+    transform:translateX(0);
+    letter-spacing:-.088em;
+    animation-timing-function:ease-in-out;
+  }
+  73% {transform:translateX(0);letter-spacing:.025em;animation-timing-function:ease-in-out}
+  87% {transform:translateX(0);letter-spacing:-.080em;animation-timing-function:ease-out}
+  100% {transform:translateX(0);letter-spacing:var(--type-display-tracking)}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .portfolio-home .hero-title .hero-motion-text {
+    animation:hero-phrase-tracking 2.8s both !important;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero-motion-phrase {display:inline;white-space:normal}
+  .hero-motion-measure {display:none}
+  .hero-motion-text {position:static;white-space:normal}
+}
