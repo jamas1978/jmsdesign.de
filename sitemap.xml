@@ -1,99 +1,771 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jmsdesign.de/de/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/" />
   </url>
   <url>
     <loc>https://jmsdesign.de/de/contact</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/contact</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/contact</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/contact</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/contact</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/contact</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/contact" />
   </url>
   <url>
     <loc>https://jmsdesign.de/de/cases/audi</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/cases/audi</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/cases/audi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/cases/audi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/cases/audi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/cases/audi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/cases/audi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/cases/audi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/audi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/audi" />
   </url>
   <url>
     <loc>https://jmsdesign.de/de/cases/qvest</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/cases/qvest</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/cases/qvest</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/cases/qvest</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/cases/qvest</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/cases/qvest</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/cases/qvest</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/cases/qvest</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/qvest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/qvest" />
   </url>
   <url>
     <loc>https://jmsdesign.de/de/cases/cap-anamur</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/cases/cap-anamur</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/cases/cap-anamur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/cases/cap-anamur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/cases/cap-anamur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/cases/cap-anamur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/cases/cap-anamur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/cases/cap-anamur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/cap-anamur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/cap-anamur" />
   </url>
   <url>
     <loc>https://jmsdesign.de/de/cases/mini</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/cases/mini</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/cases/mini</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/cases/mini</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/cases/mini</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/cases/mini</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/cases/mini</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/cases/mini</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/mini" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/mini" />
   </url>
   <url>
     <loc>https://jmsdesign.de/de/cases/lanxess</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/cases/lanxess</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/cases/lanxess</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/cases/lanxess</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/cases/lanxess</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/cases/lanxess</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/cases/lanxess</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/cases/lanxess</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/lanxess" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/lanxess" />
   </url>
   <url>
     <loc>https://jmsdesign.de/de/cases/metro</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
   </url>
   <url>
     <loc>https://jmsdesign.de/en/cases/metro</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/es/cases/metro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/fr/cases/metro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/it/cases/metro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/pt/cases/metro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/ja/cases/metro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
+  </url>
+  <url>
+    <loc>https://jmsdesign.de/zh/cases/metro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jmsdesign.de/de/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsdesign.de/en/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsdesign.de/es/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jmsdesign.de/fr/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jmsdesign.de/it/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://jmsdesign.de/pt/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jmsdesign.de/ja/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://jmsdesign.de/zh/cases/metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmsdesign.de/en/cases/metro" />
   </url>
 </urlset>
