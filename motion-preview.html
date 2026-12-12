@@ -34,39 +34,44 @@
   <meta property="og:locale:alternate" content="de_DE">
 <style id="approach-motion-preview">
 
-/* Complexity → structure → focus. Independent word transforms preserve text flow. */
-#approach-title .approach-word {display:inline-block;vertical-align:baseline}
+/* Letter choreography: scatter, travel, assemble, then reveal the answer. */
+#approach-title .approach-word {display:inline-block;vertical-align:baseline;position:relative}
 #approach-title .approach-idea {color:var(--pink)}
-@keyframes approach-organize {
-  0%, 15% {transform:translate3d(var(--dx),var(--dy),0) rotate(var(--angle));opacity:.72}
-  72% {transform:translate3d(calc(var(--dx) * -.05),0,0) rotate(0deg);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+#approach-title .approach-letter-layer {display:none}
+#approach-title .approach-letter {display:inline-block}
+@keyframes approach-letter-journey {
+  0%,8% {transform:translate3d(var(--x),var(--y),0) rotate(var(--r));opacity:.58}
+  36% {transform:translate3d(var(--mid-x),var(--mid-y),0) rotate(calc(var(--r) * -.5));opacity:.92}
+  78% {transform:translate3d(calc(var(--x) * -.05),0,0) rotate(0deg);opacity:1}
   100% {transform:translate3d(0,0,0) rotate(0deg);opacity:1}
 }
-@keyframes approach-clarity {
-  0% {transform:translate3d(0,.32em,0);opacity:0}
-  100% {transform:translate3d(0,0,0);opacity:1}
-}
-@keyframes approach-focus {
-  0% {transform:translate3d(0,.32em,0) scale(.92);opacity:0}
-  100% {transform:translate3d(0,0,0) scale(1);opacity:1}
-}
+@keyframes approach-layer-out {from {visibility:visible} to {visibility:hidden}}
+@keyframes approach-word-in {from {opacity:0} to {opacity:1}}
+@keyframes approach-answer-in {from {opacity:0} to {opacity:1}}
 @media (prefers-reduced-motion:no-preference) {
-  #approach-title.approach-ready:not(.approach-played) .approach-complex {
-    transform:translate3d(var(--dx),var(--dy),0) rotate(var(--angle));opacity:.72;
+  #approach-title.approach-ready .approach-letter-layer {
+    display:flex;position:absolute;inset:0;align-items:baseline;justify-content:center;
+    pointer-events:none;white-space:nowrap;letter-spacing:inherit;
   }
-  #approach-title.approach-ready:not(.approach-played) .approach-clear {
-    transform:translate3d(0,.32em,0);opacity:0;
+  #approach-title.approach-ready:not(.approach-played) .approach-letter {
+    transform:translate3d(var(--x),var(--y),0) rotate(var(--r));opacity:.58;
   }
-  #approach-title.approach-played .approach-complex {
-    animation:approach-organize 1.5s cubic-bezier(.24,.68,.26,1) var(--delay,0s) both !important;
-    translate:calc(var(--out-x,0em) * var(--approach-exit,0)) calc(-.12em * var(--approach-exit,0));
+  #approach-title.approach-ready:not(.approach-played) .approach-final,
+  #approach-title.approach-ready:not(.approach-played) .approach-clear {opacity:0}
+  #approach-title.approach-played .approach-letter {
+    animation:approach-letter-journey 1.65s cubic-bezier(.22,.65,.25,1) var(--delay,0s) both !important;
+  }
+  #approach-title.approach-played .approach-letter-layer {
+    animation:approach-layer-out 2.2s steps(1,end) both !important;
+  }
+  #approach-title.approach-played .approach-final {
+    animation:approach-word-in 2.2s steps(1,end) both !important;
   }
   #approach-title.approach-played .approach-clear {
-    animation:approach-clarity .95s cubic-bezier(.18,.72,.24,1) 1.03s both !important;
+    animation:approach-answer-in .48s ease-out 2.42s both !important;
   }
-  #approach-title.approach-played .approach-idea {
-    animation:approach-focus 1.02s cubic-bezier(.18,.72,.24,1) 1.37s both !important;
-    transform-origin:left center;
+  #approach-title.approach-played .approach-complex {
+    translate:calc(var(--out-x,0em) * var(--approach-exit,0)) calc(-.12em * var(--approach-exit,0));
   }
 }
 </style>
@@ -85,7 +90,7 @@
     </nav>
     <div class="header-controls">
     <a class="availability" href="/en/contact" aria-label="Open to in-house roles and projects"><span class="availability-dot" aria-hidden="true"></span>Open to in-house roles and projects</a>
-    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=10" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=10" lang="de" hreflang="de">DE</a></nav>
+    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=11" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=11" lang="de" hreflang="de">DE</a></nav>
     <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu" data-label-open="Open navigation" data-label-close="Close navigation">
       <span></span>
       <span></span>
@@ -306,7 +311,7 @@
     <section id="approach" class="capabilities section-shell">
       <div class="section-head reveal">
         <p class="eyebrow">How I work</p>
-        <h2 id="approach-title"><span class="approach-word approach-complex" style="--dx:.36em;--dy:-.30em;--angle:-7deg;--out-x:-.72em;--delay:0.000s">The</span> <span class="approach-word approach-complex" style="--dx:-.27em;--dy:.33em;--angle:7deg;--out-x:.64em;--delay:0.085s">more</span> <span class="approach-word approach-complex" style="--dx:.30em;--dy:-.24em;--angle:-6deg;--out-x:-.44em;--delay:0.170s">complex</span> <span class="approach-word approach-complex" style="--dx:-.32em;--dy:.31em;--angle:6deg;--out-x:.76em;--delay:0.255s">the</span> <span class="approach-word approach-complex" style="--dx:-.18em;--dy:-.32em;--angle:-7deg;--out-x:.55em;--delay:0.340s">challenge,</span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the idea.</span></h2>
+        <h2 id="approach-title" aria-label="The more complex the challenge, the clearer the idea."><span class="approach-word approach-complex" style="--out-x:-0.72em"><span class="approach-final">The</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:-0.62em;--y:-0.54em;--r:-18deg;--mid-x:0.32em;--mid-y:0.27em;--delay:0.000s">T</span><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.020s">h</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.040s">e</span></span></span> <span class="approach-word approach-complex" style="--out-x:0.64em"><span class="approach-final">more</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:-0.62em;--y:-0.54em;--r:-18deg;--mid-x:0.32em;--mid-y:0.27em;--delay:0.060s">m</span><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.080s">o</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.100s">r</span><span class="approach-letter" style="--x:-0.22em;--y:0.68em;--r:17deg;--mid-x:0.36em;--mid-y:-0.24em;--delay:0.120s">e</span></span></span> <span class="approach-word approach-complex" style="--out-x:-0.44em"><span class="approach-final">complex</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.140s">c</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.160s">o</span><span class="approach-letter" style="--x:-0.22em;--y:0.68em;--r:17deg;--mid-x:0.36em;--mid-y:-0.24em;--delay:0.180s">m</span><span class="approach-letter" style="--x:0.18em;--y:0.52em;--r:-16deg;--mid-x:-0.36em;--mid-y:-0.2em;--delay:0.200s">p</span><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.220s">l</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.240s">e</span><span class="approach-letter" style="--x:0.42em;--y:-0.65em;--r:20deg;--mid-x:-0.26em;--mid-y:0.25em;--delay:0.260s">x</span></span></span> <span class="approach-word approach-complex" style="--out-x:0.76em"><span class="approach-final">the</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.280s">t</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.300s">h</span><span class="approach-letter" style="--x:0.42em;--y:-0.65em;--r:20deg;--mid-x:-0.26em;--mid-y:0.25em;--delay:0.320s">e</span></span></span> <span class="approach-word approach-complex" style="--out-x:0.55em"><span class="approach-final">challenge,</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.340s">c</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.360s">h</span><span class="approach-letter" style="--x:0.42em;--y:-0.65em;--r:20deg;--mid-x:-0.26em;--mid-y:0.25em;--delay:0.380s">a</span><span class="approach-letter" style="--x:-0.62em;--y:-0.54em;--r:-18deg;--mid-x:0.32em;--mid-y:0.27em;--delay:0.400s">l</span><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.420s">l</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.440s">e</span><span class="approach-letter" style="--x:-0.22em;--y:0.68em;--r:17deg;--mid-x:0.36em;--mid-y:-0.24em;--delay:0.460s">n</span><span class="approach-letter" style="--x:0.18em;--y:0.52em;--r:-16deg;--mid-x:-0.36em;--mid-y:-0.2em;--delay:0.480s">g</span><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.500s">e</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.520s">,</span></span></span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the idea.</span></h2>
         <p class="section-copy">I clarify what the audience needs to understand, develop distinct creative routes and agree on a direction with the people responsible for the brief. Then I guide the team through delivery.</p>
       </div>
       <div class="cap-list">
@@ -388,7 +393,7 @@
     if(startedAt===null) return;
     const rect=title.getBoundingClientRect(), vh=window.innerHeight;
     const p=clamp((vh*.68-rect.bottom)/Math.max(1,vh*.56));
-    const gate=clamp((now-startedAt-2250)/300);
+    const gate=clamp((now-startedAt-3150)/300);
     const target=p*p*(3-2*p)*gate;
     const dt=last?Math.min(48,now-last):16;
     last=now;
