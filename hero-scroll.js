@@ -31,3 +31,17 @@
   if (reduced.addEventListener) reduced.addEventListener('change', schedule);
   schedule();
 })();
+
+/* Trigger the archive headline once, when it reaches the viewport. */
+(() => {
+  const title = document.getElementById('archive-title');
+  if (!title || !('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    title.classList.add('archive-motion-played');
+    observer.disconnect();
+  }, {threshold:.15});
+  title.classList.add('archive-motion-ready');
+  observer.observe(title);
+})();
