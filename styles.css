@@ -684,9 +684,12 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
   .portfolio-home .archive .archive-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(var(--space-5),2vw,var(--space-7))}
 }
 .archive .archive-grid .archive-card {border-radius:0;aspect-ratio:auto;min-width:0}
-.archive .archive-grid .archive-card > img {width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center}
-.archive .archive-grid .archive-card:hover > img {transform:none}
-.archive .archive-grid .archive-card figcaption {position:static;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-2) var(--space-5);border-radius:0;background:var(--ink);padding:clamp(var(--space-4),2vw,var(--space-6))}
+/* Original 1200 x 900 collages: hide the 60px side margins and only the
+   common blank top/bottom area, keeping the complete artwork and internal gaps. */
+.archive .archive-grid .archive-artwork {position:relative;width:100%;aspect-ratio:1080/754;overflow:hidden}
+.archive .archive-grid .archive-artwork > img {position:absolute;display:block;width:111.111111%;max-width:none;height:auto;aspect-ratio:4/3;object-fit:contain;left:-5.555556%;top:-7.692308%;transform:none}
+.archive .archive-grid .archive-card:hover .archive-artwork > img {transform:none}
+.archive .archive-grid .archive-card figcaption {position:static;width:100%;margin:0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-2) var(--space-5);border-radius:0;background:var(--ink);padding:clamp(var(--space-4),2vw,var(--space-6))}
 .archive .archive-grid .archive-card span {text-align:left;opacity:.85}
 @media(max-width:767px){
   .experience-tile summary {grid-template-columns:minmax(0,1fr);padding:var(--space-5) var(--space-6) var(--space-5) 0;gap:var(--space-2)}
