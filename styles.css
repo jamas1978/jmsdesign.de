@@ -960,3 +960,36 @@ h1,h2,h3,.type-h1,.type-h2,.type-h3,.experience-tile__client {
 @media (max-width:360px) {
   .project-meta-row {grid-template-columns:minmax(0,1fr)}
 }
+
+/* Shared editorial section headers: archive and approach. */
+.portfolio-home .archive .archive-head,
+.portfolio-home #approach .section-head {
+  display:grid;
+  grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr);
+  column-gap:7vw;
+  row-gap:var(--space-5);
+  align-items:end;
+  margin-bottom:var(--space-7);
+  border-top:1px solid var(--line);
+  padding-top:28px;
+}
+.portfolio-home .archive .archive-head > div,
+.portfolio-home #approach .section-heading {min-width:0}
+.portfolio-home .archive .archive-head .eyebrow,
+.portfolio-home #approach .section-head .eyebrow {margin:0 0 var(--space-4)}
+.portfolio-home .archive .archive-head h2,
+.portfolio-home #approach .section-head h2 {margin:0}
+.portfolio-home .archive .archive-head > p,
+.portfolio-home #approach .section-head > .section-copy {
+  color:var(--muted);
+  width:100%;
+  min-width:0;
+  max-width:430px;
+  margin:0 0 8px;
+}
+@media (max-width:1000px) {
+  .portfolio-home .archive .archive-head,
+  .portfolio-home #approach .section-head {grid-template-columns:minmax(0,1fr);margin-bottom:var(--space-6)}
+  .portfolio-home .archive .archive-head > p,
+  .portfolio-home #approach .section-head > .section-copy {max-width:560px;margin:0}
+}
