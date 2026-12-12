@@ -1,12 +1,6 @@
 name: Build portfolio translations (preview)
 on:
   workflow_dispatch:
-  push:
-    branches: ['preview/multilingual']
-    paths:
-      - 'en/**'
-      - 'tools/build_translations.py'
-      - '.github/workflows/portfolio-translations.yml'
 permissions:
   contents: write
 concurrency:
@@ -26,11 +20,11 @@ jobs:
         run: python -m pip install 'argostranslate==1.11.0' 'beautifulsoup4==4.13.4'
       - name: Generate translated HTML
         run: python tools/build_translations.py
-      - name: Commit generated preview only
+      - name: Commit generated translation candidates separately
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add es fr it pt ja zh i18n-ready.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Generate multilingual portfolio preview"
-          git push origin HEAD:preview/multilingual
+          git push origin "HEAD:refs/heads/translation/candidates-${GITHUB_RUN_ID}"
