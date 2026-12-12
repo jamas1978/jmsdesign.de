@@ -1,0 +1,6 @@
+/* Only new locale previews. No selectors affect the eight existing languages. */
+html[lang="nl"] :is(.project-title,.info-title,.case-copy h3,.gallery-head h2,.section-head h2) {overflow-wrap:anywhere;hyphens:auto}
+html[lang="nl"] .portfolio-home .hero-title {--type-hero-size:clamp(50px,9vw,150px)}
+@media(max-width:640px) {
+  html[lang="nl"] .portfolio-home .hero-title {--type-hero-size:clamp(29px,9.5vw,62px)}
+}
