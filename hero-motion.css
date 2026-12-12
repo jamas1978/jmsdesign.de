@@ -79,3 +79,16 @@
     translate:calc(var(--archive-travel) * var(--archive-scroll-progress,0)) 0;
   }
 }
+
+/* Mobile hero: let content define its height rather than stretching the
+   introduction to the bottom of the viewport. Desktop stays unchanged. */
+@media (max-width:640px) {
+  .portfolio-home .hero {
+    min-height:0;
+    grid-template-rows:auto auto auto;
+  }
+  .portfolio-home .hero-title {
+    margin-top:clamp(36px,6vh,56px);
+    margin-bottom:clamp(44px,12vw,64px);
+  }
+}
