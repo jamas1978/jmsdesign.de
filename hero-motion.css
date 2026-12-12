@@ -1,11 +1,11 @@
-/* Motion experiment — only the closing phrase of the homepage hero.
-   The invisible measurement span reserves the final width throughout. */
+/* Motion experiment 02: a measured horizontal glide, with no tracking changes. */
 .hero-motion-phrase {
   position:relative;
   display:inline-block;
   vertical-align:baseline;
   white-space:nowrap;
   max-width:100%;
+  --motion-distance:clamp(36px, 13vw, 180px);
 }
 .hero-motion-measure {visibility:hidden;user-select:none}
 .hero-motion-text {
@@ -14,29 +14,13 @@
   white-space:nowrap;
   letter-spacing:inherit;
 }
-@keyframes hero-phrase-tracking {
-  0% {
-    transform:translateX(100vw);
-    letter-spacing:.16em;
-    animation-timing-function:cubic-bezier(.16,.76,.28,1);
-  }
-  36% {
-    transform:translateX(0);
-    letter-spacing:.10em;
-    animation-timing-function:cubic-bezier(.36,.02,.28,1);
-  }
-  57% {
-    transform:translateX(0);
-    letter-spacing:-.088em;
-    animation-timing-function:ease-in-out;
-  }
-  73% {transform:translateX(0);letter-spacing:.025em;animation-timing-function:ease-in-out}
-  87% {transform:translateX(0);letter-spacing:-.080em;animation-timing-function:ease-out}
-  100% {transform:translateX(0);letter-spacing:var(--type-display-tracking)}
+@keyframes hero-phrase-glide {
+  0%, 50%, 100% {transform:translate3d(0,0,0)}
+  25%, 75% {transform:translate3d(var(--motion-distance),0,0)}
 }
 @media (prefers-reduced-motion:no-preference) {
   .portfolio-home .hero-title .hero-motion-text {
-    animation:hero-phrase-tracking 2.8s both !important;
+    animation:hero-phrase-glide 6.4s cubic-bezier(.45,0,.55,1) .25s both !important;
   }
 }
 @media (prefers-reduced-motion:reduce) {
