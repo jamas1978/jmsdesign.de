@@ -1,0 +1,56 @@
+/* Locale-specific typography only. The existing DE/EN design is unchanged. */
+html:is([lang="es"],[lang="fr"],[lang="it"],[lang="pt"],[lang="ja"],[lang="zh"]) :is(.project-title,.info-title,.case-copy h3,.gallery-head h2,.section-head h2) {
+  overflow-wrap:anywhere;
+  hyphens:auto;
+}
+html:is([lang="ja"],[lang="zh"]) {
+  --type-display-tracking:0;
+  --type-h1-tracking:0;
+  --type-h2-tracking:0;
+  --type-hero-leading:1.13;
+  --type-h1-leading:1.13;
+  --type-h2-leading:1.16;
+}
+html[lang="ja"] {
+  --display:"Inter Tight","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans CJK JP",sans-serif;
+}
+html[lang="zh"] {
+  --display:"Inter Tight","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+html:is([lang="ja"],[lang="zh"]) body {
+  font-family:var(--display);
+}
+html:is([lang="ja"],[lang="zh"]) .portfolio-home .hero-title {
+  --type-hero-size:clamp(32px,8vw,132px);
+  line-height:1.15;
+  letter-spacing:0;
+}
+html:is([lang="ja"],[lang="zh"]) :is(.project-title,.info-title) {
+  --type-h1-size:clamp(38px,7vw,118px);
+  line-height:1.14;
+  letter-spacing:0;
+  word-break:normal;
+}
+html:is([lang="ja"],[lang="zh"]) :is(.section-head h2,.gallery-head h2,.archive-head h2,.case-copy h3) {
+  --type-h2-size:clamp(32px,5vw,80px);
+  line-height:1.18;
+  letter-spacing:0;
+  word-break:normal;
+}
+html:is([lang="ja"],[lang="zh"]) #approach-title .approach-word {
+  white-space:nowrap;
+}
+@media (max-width:640px) {
+  html:is([lang="es"],[lang="fr"],[lang="it"],[lang="pt"]) .portfolio-home .hero-title {
+    --type-hero-size:clamp(32px,10.5vw,67px);
+  }
+  html:is([lang="ja"],[lang="zh"]) .portfolio-home .hero-title {
+    --type-hero-size:clamp(23px,8.1vw,52px);
+  }
+  html:is([lang="ja"],[lang="zh"]) :is(.project-title,.info-title) {
+    --type-h1-size:clamp(29px,8.6vw,52px);
+  }
+  html:is([lang="ja"],[lang="zh"]) :is(.section-head h2,.gallery-head h2,.archive-head h2,.case-copy h3) {
+    --type-h2-size:clamp(27px,7.8vw,47px);
+  }
+}
