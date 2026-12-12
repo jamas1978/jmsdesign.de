@@ -261,7 +261,7 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 :is(.case-link,.project-next a):is([href$="/mini"],[href$="mini.html"]) .external-icon{background:#8a3f2b}
 :is(.case-link,.project-next a):is([href$="/cap-anamur"],[href$="cap-anamur.html"]) .external-icon{background:#079fd7}
 :is(.case-link,.project-next a):is([href$="/lanxess"],[href$="lanxess.html"]) .external-icon,.archive-case-link .external-icon{background:#c51a32}
-:is(.case-link,.project-next a):is([href$="/metro"],[href$="metro.html"]) .external-icon{background:#353184}
+:is(.case-link,.project-next a):is([href$="/metro"],[href$="metro.html"]) .external-icon{background:#002069}
 :is(.case-link,.project-next a)[href$="telekom.html"] .external-icon{background:#e20074}
 
 /* Keep the blue arrow legible on Cap Anamur's blue card. */
@@ -283,7 +283,7 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 .case-metro{background:#002069;color:#fff}
 .case-metro .case-link[href] .external-icon{background:#fef100}
 .case-lanxess-page{--case-accent:#c51a32}
-.case-metro-page{--case-accent:#353184}
+.case-metro-page{--case-accent:#002069}
 .case-lanxess-page .project-title em,.case-metro-page .project-title em{font-style:normal;color:var(--case-accent)}
 .case-lanxess-page .project-feature,.case-metro-page .project-feature{min-height:0;background:var(--bg)}
 .case-lanxess-page .project-feature img,.case-metro-page .project-feature img{min-height:0;max-height:80vh;object-fit:contain;padding:3vw}
