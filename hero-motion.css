@@ -30,3 +30,10 @@
     animation:hero-wave-dot 1.08s cubic-bezier(.16,.76,.28,1) calc(.90s + var(--sequence) * .14s) both !important;
   }
 }
+
+/* Scroll reprise: independent translate composes with the entrance transform. */
+@media (prefers-reduced-motion:no-preference) {
+  .portfolio-home .hero-title .hero-motion-word {
+    translate:calc(var(--travel) * var(--hero-scroll-progress,0)) 0;
+  }
+}
