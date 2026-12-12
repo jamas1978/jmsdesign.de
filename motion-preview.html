@@ -39,7 +39,7 @@
 #approach-title .approach-idea {color:var(--pink)}
 @media (prefers-reduced-motion:no-preference) {
   #approach-title.approach-ready .approach-complex {
-    transform:translate3d(calc(var(--dx) * var(--disorder,0)),calc(var(--dy) * var(--disorder,0)),0)
+    transform:translate3d(calc(var(--dx) * var(--disorder,0) + var(--dx) * var(--approach-exit,0)),calc(var(--dy) * var(--disorder,0) + var(--dy) * var(--approach-exit,0) * .22),0)
       rotate(calc(var(--angle) * var(--disorder,0)));
   }
   #approach-title.approach-ready .approach-clear {
@@ -63,7 +63,7 @@
     </nav>
     <div class="header-controls">
     <a class="availability" href="/en/contact" aria-label="Open to in-house roles and projects"><span class="availability-dot" aria-hidden="true"></span>Open to in-house roles and projects</a>
-    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=8" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=8" lang="de" hreflang="de">DE</a></nav>
+    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=9" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=9" lang="de" hreflang="de">DE</a></nav>
     <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu" data-label-open="Open navigation" data-label-close="Close navigation">
       <span></span>
       <span></span>
@@ -357,24 +357,32 @@
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   const clamp = n => Math.max(0, Math.min(1,n));
   const ease = n => n*n*(3-2*n);
-  let frame=0, progress=null, last=0;
+  let frame=0, progress=null, exitProgress=null, last=0;
   function render(now) {
     frame=0;
     if (reduced.matches) {
       title.classList.remove('approach-ready');
-      progress=null; last=0; return;
+      progress=null; exitProgress=null; last=0;
+      title.style.removeProperty('--approach-exit');
+      return;
     }
     const rect=title.getBoundingClientRect();
     const vh=window.innerHeight;
     const target=clamp((vh*.94-rect.top)/Math.max(1,vh*.52));
+    // Leave a calm interval after the words have aligned, then reprise motion.
+    const exitTarget=clamp((vh*.30-rect.top)/Math.max(1,vh*.30+rect.height*.25));
     const dt=last?Math.min(48,now-last):16;
     last=now;
-    progress=progress===null?target:progress+(target-progress)*(1-Math.exp(-dt/105));
+    const damping=1-Math.exp(-dt/105);
+    progress=progress===null?target:progress+(target-progress)*damping;
+    exitProgress=exitProgress===null?exitTarget:exitProgress+(exitTarget-exitProgress)*damping;
+    if(Math.abs(exitTarget-exitProgress)<.001) exitProgress=exitTarget;
     if(Math.abs(target-progress)<.001) progress=target;
     title.style.setProperty('--disorder',(1-ease(clamp(progress/.76))).toFixed(4));
     title.style.setProperty('--clarity-offset',(1-ease(clamp((progress-.25)/.75))).toFixed(4));
+    title.style.setProperty('--approach-exit',(1.8*ease(exitProgress)).toFixed(4));
     title.classList.add('approach-ready');
-    if(progress!==target) frame=requestAnimationFrame(render); else last=0;
+    if(progress!==target||exitProgress!==exitTarget) frame=requestAnimationFrame(render); else last=0;
   }
   const schedule=()=>{if(!frame) frame=requestAnimationFrame(render)};
   window.addEventListener('scroll',schedule,{passive:true});
