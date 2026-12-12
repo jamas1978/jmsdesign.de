@@ -4,3 +4,27 @@ html[lang="nl"] .portfolio-home .hero-title {--type-hero-size:clamp(50px,9vw,150
 @media(max-width:640px) {
   html[lang="nl"] .portfolio-home .hero-title {--type-hero-size:clamp(29px,9.5vw,62px)}
 }
+
+/* Arabic: natural RTL reading flow, but retain the established header positions. */
+html[lang="ar"] {
+  --display:"Noto Sans Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
+  --type-display-tracking:0;--type-h1-tracking:0;--type-h2-tracking:0;
+  --type-hero-leading:1.55;--type-h1-leading:1.4;--type-h2-leading:1.45;
+}
+html[lang="ar"] body {font-family:var(--display)}
+html[lang="ar"] :is(.site-header,.header-controls,.language-switch,.experience-brands,.contact-mail) {direction:ltr}
+html[lang="ar"] :is(.main-nav,.availability,.mobile-menu-panel) {direction:rtl}
+html[lang="ar"] :is(.hero-title,.project-title,.info-title,.section-head h2,.case-copy h3,.archive-head h2,.gallery-head h2) {letter-spacing:0;line-height:1.45;overflow-wrap:normal;word-break:normal;hyphens:none}
+html[lang="ar"] .portfolio-home .hero-title {--type-hero-size:clamp(35px,7vw,120px)}
+html[lang="ar"] :is(.project-title,.info-title) {--type-h1-size:clamp(36px,6.8vw,105px)}
+html[lang="ar"] :is(.section-head h2,.case-copy h3,.archive-head h2,.gallery-head h2) {--type-h2-size:clamp(30px,5vw,76px)}
+html[lang="ar"] :is(.hero-motion-word,.approach-word,.archive-motion-word) {letter-spacing:0}
+html[lang="ar"] .contact-mail {text-align:right}
+html[lang="ar"] .case-copy h3[dir="ltr"] {text-align:right}
+html[lang="ar"] .gallery-card figcaption {direction:rtl}
+html[lang="ar"] .approach-word {transform-origin:center}
+@media(max-width:640px) {
+  html[lang="ar"] .portfolio-home .hero-title {--type-hero-size:clamp(24px,7.3vw,49px)}
+  html[lang="ar"] :is(.project-title,.info-title) {--type-h1-size:clamp(27px,7.8vw,49px)}
+  html[lang="ar"] :is(.section-head h2,.case-copy h3,.archive-head h2,.gallery-head h2) {--type-h2-size:clamp(25px,7.2vw,45px)}
+}
