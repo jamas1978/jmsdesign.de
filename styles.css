@@ -796,6 +796,23 @@ figcaption,.type-caption,.stat span,.visual-caption,.gallery-card figcaption,
   letter-spacing:var(--type-h3-tracking);
 }
 /* Deliberate display exception: established two-line contact signature. */
+.contact .contact-mail {margin-bottom:var(--space-5)}
+.contact-page-link {
+  display:flex;
+  align-items:center;
+  gap:var(--space-2);
+  width:fit-content;
+  max-width:100%;
+  margin-bottom:clamp(var(--space-7),8vw,var(--space-10));
+  padding-bottom:var(--space-1);
+  border-bottom:1px solid currentColor;
+  font-size:var(--type-ui-size);
+  font-weight:var(--type-semibold);
+  line-height:var(--type-small-leading);
+  color:var(--bg);
+}
+.contact-page-link:hover {border-color:var(--pink)}
+.contact-page-link .external-icon {background:var(--pink)}
 .contact-mail {
   font-size:var(--type-contact-size);
   font-weight:var(--type-medium);
