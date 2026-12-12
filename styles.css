@@ -454,6 +454,9 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 .index-accent--metro{color:#fef100}
 
 
+/* Hide the stray top-edge fragment in the mobile social artwork without altering the source JPEG. */
+@media (max-width:640px){.case-qvest .gallery-card img[src="/assets/work/qvest/social.jpg"]{clip-path:inset(2% 0 0 0)}}
+
 /* QVEST illustration system — consistent card proportions */
 .case-qvest .qvest-illustration-gallery{
   grid-template-columns:repeat(2,minmax(0,1fr));
