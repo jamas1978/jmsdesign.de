@@ -65,6 +65,41 @@
     translate:calc(var(--travel) * var(--hero-scroll-progress,0)) 0;
   }
 }
+
+/* Archive title: a short editorial reveal, leaving the project list static. */
+.archive-motion-word {
+  display:inline-block;
+  vertical-align:baseline;
+  white-space:nowrap;
+}
+.archive-motion-dot {
+  display:inline-block;
+  color:var(--pink);
+  transform-origin:50% 80%;
+}
+@keyframes archive-word-reveal {
+  0% {transform:translate3d(var(--archive-travel),.13em,0);opacity:.2}
+  65% {transform:translate3d(var(--archive-overshoot),0,0);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+  100% {transform:translate3d(0,0,0);opacity:1}
+}
+@keyframes archive-dot-reveal {
+  0% {transform:translate3d(.35em,-.18em,0) scale(.5);opacity:0}
+  70% {transform:translate3d(-.025em,0,0) scale(1.13);opacity:1}
+  100% {transform:translate3d(0,0,0) scale(1);opacity:1}
+}
+@media (prefers-reduced-motion:no-preference) {
+  #archive-title.archive-motion-ready:not(.archive-motion-played) .archive-motion-word {
+    transform:translate3d(var(--archive-travel),.13em,0);
+    opacity:.2;
+  }
+  #archive-title.archive-motion-ready:not(.archive-motion-played) .archive-motion-dot {opacity:0}
+  #archive-title.archive-motion-played .archive-motion-word {
+    animation:archive-word-reveal 1.65s cubic-bezier(.18,.72,.24,1) var(--archive-delay) both !important;
+  }
+  #archive-title.archive-motion-played .archive-motion-dot {
+    animation:archive-dot-reveal .85s cubic-bezier(.18,.72,.24,1) .8s both !important;
+  }
+}
 </style>
 
   
@@ -243,7 +278,7 @@
 
     <section id="additional-work" class="archive section-shell" aria-labelledby="archive-title">
       <div class="archive-head reveal">
-        <div><p class="eyebrow">Weitere Projekterfahrung</p><h2 id="archive-title">Beyond the visible<span class="accent-word">.</span></h2></div>
+        <div><p class="eyebrow">Weitere Projekterfahrung</p><h2 id="archive-title"><span class="archive-motion-word" style="--archive-travel:-.48em;--archive-overshoot:.035em;--archive-delay:0s">Beyond</span> <span class="archive-motion-word" style="--archive-travel:.22em;--archive-overshoot:-.02em;--archive-delay:.14s">the</span> <span class="archive-motion-word" style="--archive-travel:.55em;--archive-overshoot:-.035em;--archive-delay:.28s">visible<span class="archive-motion-dot accent-word">.</span></span></h2></div>
         <p>Ausgewählte Projekte aus unterschiedlichen Branchen. Kreative Verantwortung, Konzeption und Umsetzung – im Detail aufklappbar.</p>
       </div>
       <div class="experience-bento">
@@ -403,6 +438,20 @@
   window.addEventListener('pageshow', schedule);
   if (reduced.addEventListener) reduced.addEventListener('change', schedule);
   schedule();
+})();
+
+/* Trigger the archive headline once, when it reaches the viewport. */
+(() => {
+  const title = document.getElementById('archive-title');
+  if (!title || !('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    title.classList.add('archive-motion-played');
+    observer.disconnect();
+  }, {threshold:.15});
+  title.classList.add('archive-motion-ready');
+  observer.observe(title);
 })();
 </script>
 </body></html>
