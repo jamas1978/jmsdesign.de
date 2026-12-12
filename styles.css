@@ -678,8 +678,11 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 .experience-tile__body p {margin:0}
 .experience-tile[open] summary {padding-bottom:var(--space-5)}
 .archive-secondary-title {margin:var(--space-8) 0 var(--space-5)}
-/* Full-width artwork, captions outside the image. */
+/* Archive artwork: two columns on desktop, full width on smaller screens. */
 .archive .archive-grid {grid-template-columns:minmax(0,1fr);gap:clamp(var(--space-5),3vw,var(--space-7))}
+@media (min-width:1001px) {
+  .portfolio-home .archive .archive-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(var(--space-5),2vw,var(--space-7))}
+}
 .archive .archive-grid .archive-card {border-radius:0;aspect-ratio:auto;min-width:0}
 .archive .archive-grid .archive-card > img {width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center}
 .archive .archive-grid .archive-card:hover > img {transform:none}
