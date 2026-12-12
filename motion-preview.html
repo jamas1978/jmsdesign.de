@@ -34,43 +34,19 @@
   <meta property="og:locale:alternate" content="de_DE">
 <style id="approach-motion-preview">
 
-/* Letter choreography: scatter, travel, assemble, then reveal the answer. */
+/* Editorial split-flap: fixed glyph positions, no decorative display housing. */
 #approach-title .approach-word {display:inline-block;vertical-align:baseline;position:relative}
 #approach-title .approach-idea {color:var(--pink)}
 #approach-title .approach-letter-layer {display:none}
-#approach-title .approach-letter {display:inline-block}
-@keyframes approach-letter-journey {
-  0%,8% {transform:translate3d(var(--x),var(--y),0) rotate(var(--r));opacity:.58}
-  36% {transform:translate3d(var(--mid-x),var(--mid-y),0) rotate(calc(var(--r) * -.5));opacity:.92}
-  78% {transform:translate3d(calc(var(--x) * -.05),0,0) rotate(0deg);opacity:1}
-  100% {transform:translate3d(0,0,0) rotate(0deg);opacity:1}
-}
-@keyframes approach-layer-out {from {visibility:visible} to {visibility:hidden}}
-@keyframes approach-word-in {from {opacity:0} to {opacity:1}}
+#approach-title .approach-letter {position:absolute;top:0;bottom:0;text-align:center;perspective:4em;white-space:nowrap;pointer-events:none}
+#approach-title .approach-flap {display:block;transform-origin:50% 50%;backface-visibility:hidden}
 @keyframes approach-answer-in {from {opacity:0} to {opacity:1}}
 @media (prefers-reduced-motion:no-preference) {
-  #approach-title.approach-ready .approach-letter-layer {
-    display:flex;position:absolute;inset:0;align-items:baseline;justify-content:center;
-    pointer-events:none;white-space:nowrap;letter-spacing:inherit;
-  }
-  #approach-title.approach-ready:not(.approach-played) .approach-letter {
-    transform:translate3d(var(--x),var(--y),0) rotate(var(--r));opacity:.58;
-  }
-  #approach-title.approach-ready:not(.approach-played) .approach-final,
-  #approach-title.approach-ready:not(.approach-played) .approach-clear {opacity:0}
-  #approach-title.approach-played .approach-letter {
-    animation:approach-letter-journey 1.65s cubic-bezier(.22,.65,.25,1) var(--delay,0s) both !important;
-  }
-  #approach-title.approach-played .approach-letter-layer {
-    animation:approach-layer-out 2.2s steps(1,end) both !important;
-  }
-  #approach-title.approach-played .approach-final {
-    animation:approach-word-in 2.2s steps(1,end) both !important;
-  }
-  #approach-title.approach-played .approach-clear {
-    animation:approach-answer-in .48s ease-out 2.42s both !important;
-  }
-  #approach-title.approach-played .approach-complex {
+  #approach-title.approach-ready:not(.approach-resolved) .approach-letter-layer {display:block;position:absolute;inset:0;pointer-events:none}
+  #approach-title.approach-ready:not(.approach-resolved) .approach-final {opacity:0}
+  #approach-title.approach-ready:not(.approach-answered) .approach-clear {opacity:0}
+  #approach-title.approach-answered .approach-clear {animation:approach-answer-in .48s ease-out both !important}
+  #approach-title.approach-answered .approach-complex {
     translate:calc(var(--out-x,0em) * var(--approach-exit,0)) calc(-.12em * var(--approach-exit,0));
   }
 }
@@ -90,7 +66,7 @@
     </nav>
     <div class="header-controls">
     <a class="availability" href="/en/contact" aria-label="Open to in-house roles and projects"><span class="availability-dot" aria-hidden="true"></span>Open to in-house roles and projects</a>
-    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=11" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=11" lang="de" hreflang="de">DE</a></nav>
+    <nav class="language-switch" aria-label="Language selection"><a href="/motion-preview.html?v=12" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/motion-preview-de.html?v=12" lang="de" hreflang="de">DE</a></nav>
     <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu" data-label-open="Open navigation" data-label-close="Close navigation">
       <span></span>
       <span></span>
@@ -311,7 +287,7 @@
     <section id="approach" class="capabilities section-shell">
       <div class="section-head reveal">
         <p class="eyebrow">How I work</p>
-        <h2 id="approach-title" aria-label="The more complex the challenge, the clearer the idea."><span class="approach-word approach-complex" style="--out-x:-0.72em"><span class="approach-final">The</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:-0.62em;--y:-0.54em;--r:-18deg;--mid-x:0.32em;--mid-y:0.27em;--delay:0.000s">T</span><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.020s">h</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.040s">e</span></span></span> <span class="approach-word approach-complex" style="--out-x:0.64em"><span class="approach-final">more</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:-0.62em;--y:-0.54em;--r:-18deg;--mid-x:0.32em;--mid-y:0.27em;--delay:0.060s">m</span><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.080s">o</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.100s">r</span><span class="approach-letter" style="--x:-0.22em;--y:0.68em;--r:17deg;--mid-x:0.36em;--mid-y:-0.24em;--delay:0.120s">e</span></span></span> <span class="approach-word approach-complex" style="--out-x:-0.44em"><span class="approach-final">complex</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.140s">c</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.160s">o</span><span class="approach-letter" style="--x:-0.22em;--y:0.68em;--r:17deg;--mid-x:0.36em;--mid-y:-0.24em;--delay:0.180s">m</span><span class="approach-letter" style="--x:0.18em;--y:0.52em;--r:-16deg;--mid-x:-0.36em;--mid-y:-0.2em;--delay:0.200s">p</span><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.220s">l</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.240s">e</span><span class="approach-letter" style="--x:0.42em;--y:-0.65em;--r:20deg;--mid-x:-0.26em;--mid-y:0.25em;--delay:0.260s">x</span></span></span> <span class="approach-word approach-complex" style="--out-x:0.76em"><span class="approach-final">the</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.280s">t</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.300s">h</span><span class="approach-letter" style="--x:0.42em;--y:-0.65em;--r:20deg;--mid-x:-0.26em;--mid-y:0.25em;--delay:0.320s">e</span></span></span> <span class="approach-word approach-complex" style="--out-x:0.55em"><span class="approach-final">challenge,</span><span class="approach-letter-layer" aria-hidden="true"><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.340s">c</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.360s">h</span><span class="approach-letter" style="--x:0.42em;--y:-0.65em;--r:20deg;--mid-x:-0.26em;--mid-y:0.25em;--delay:0.380s">a</span><span class="approach-letter" style="--x:-0.62em;--y:-0.54em;--r:-18deg;--mid-x:0.32em;--mid-y:0.27em;--delay:0.400s">l</span><span class="approach-letter" style="--x:-0.48em;--y:-0.25em;--r:12deg;--mid-x:0.24em;--mid-y:0.31em;--delay:0.420s">l</span><span class="approach-letter" style="--x:-0.34em;--y:0.32em;--r:-12deg;--mid-x:0.42em;--mid-y:-0.22em;--delay:0.440s">e</span><span class="approach-letter" style="--x:-0.22em;--y:0.68em;--r:17deg;--mid-x:0.36em;--mid-y:-0.24em;--delay:0.460s">n</span><span class="approach-letter" style="--x:0.18em;--y:0.52em;--r:-16deg;--mid-x:-0.36em;--mid-y:-0.2em;--delay:0.480s">g</span><span class="approach-letter" style="--x:0.56em;--y:0.6em;--r:15deg;--mid-x:-0.28em;--mid-y:-0.35em;--delay:0.500s">e</span><span class="approach-letter" style="--x:0.73em;--y:0.14em;--r:-9deg;--mid-x:-0.35em;--mid-y:-0.32em;--delay:0.520s">,</span></span></span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the idea.</span></h2>
+        <h2 id="approach-title" aria-label="The more complex the challenge, the clearer the idea."><span class="approach-word approach-complex" style="--out-x:-0.72em"><span class="approach-final">The</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:0.64em"><span class="approach-final">more</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:-0.44em"><span class="approach-final">complex</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:0.76em"><span class="approach-final">the</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-complex" style="--out-x:0.55em"><span class="approach-final">challenge,</span><span class="approach-letter-layer" aria-hidden="true"></span></span> <span class="approach-word approach-clear">the</span> <span class="approach-word approach-clear">clearer</span> <span class="approach-word approach-clear approach-idea">the idea.</span></h2>
         <p class="section-copy">I clarify what the audience needs to understand, develop distinct creative routes and agree on a direction with the people responsible for the brief. Then I guide the team through delivery.</p>
       </div>
       <div class="cap-list">
@@ -384,40 +360,83 @@
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
   if(reduced.matches) return;
   const clamp=n=>Math.max(0,Math.min(1,n));
-  let frame=0, startedAt=null, current=0, last=0;
-  function render(now) {
-    frame=0;
-    if(reduced.matches) {
-      current=0; last=0; title.style.removeProperty('--approach-exit'); return;
+  const words=[...title.querySelectorAll('.approach-complex')];
+  const cells=[];
+  for(const word of words){
+    const final=word.querySelector('.approach-final');
+    const layer=word.querySelector('.approach-letter-layer');
+    [...final.textContent].forEach((ch,i)=>{
+      const cell=document.createElement('span');
+      cell.className='approach-letter';
+      const flap=document.createElement('span');
+      flap.className='approach-flap';
+      flap.textContent=ch;
+      cell.append(flap);layer.append(cell);
+      cells.push({word,final,cell,flap,ch,i});
+    });
+  }
+  // Measure the actual proportional type, so the final word never reflows.
+  function measure(){
+    for(const c of cells){
+      const range=document.createRange();
+      range.setStart(c.final.firstChild,c.i);range.setEnd(c.final.firstChild,c.i+1);
+      const r=range.getBoundingClientRect(), w=c.word.getBoundingClientRect();
+      c.cell.style.left=(r.left-w.left)+'px';
+      c.cell.style.width=Math.max(1,r.width)+'px';
     }
-    if(startedAt===null) return;
+  }
+  let frame=0, startedAt=null, current=0, last=0, observer;
+  const alphabet='abcdefghijklmnopqrstuvwxyz';
+  const narrow='iljtf';const wide='mwobdgq';
+  const finish=1800, answerAt=2030, exitAt=2800;
+  function glyph(c,n,step){
+    if(c.ch===',') return ['.',':',','][Math.abs(n*3+step*7)%3];
+    let pool=narrow.includes(c.ch.toLowerCase())?narrow:wide.includes(c.ch.toLowerCase())?wide:alphabet;
+    const ch=pool[(n*11+step*7)%pool.length];
+    return c.ch===c.ch.toUpperCase()?ch.toUpperCase():ch;
+  }
+  function updateLetters(elapsed){
+    cells.forEach((c,n)=>{
+      const lock=700+Math.round(n/Math.max(1,cells.length-1)*1100);
+      if(elapsed>=lock){c.flap.textContent=c.ch;c.flap.style.transform='none';return}
+      const step=Math.floor(elapsed/110), phase=(elapsed%110)/110;
+      const next=glyph(c,n,step+(phase>=.5?1:0));
+      if(c.flap.textContent!==next)c.flap.textContent=next;
+      const angle=phase<.5?-phase*150:(1-phase)*150;
+      c.flap.style.transform='rotateX('+angle.toFixed(1)+'deg)';
+    });
+  }
+  function render(now){
+    frame=0;
+    if(reduced.matches || startedAt===null) return;
+    const elapsed=now-startedAt;
+    if(elapsed<finish)updateLetters(elapsed);
+    else title.classList.add('approach-resolved');
+    if(elapsed>=answerAt)title.classList.add('approach-answered');
     const rect=title.getBoundingClientRect(), vh=window.innerHeight;
     const p=clamp((vh*.68-rect.bottom)/Math.max(1,vh*.56));
-    const gate=clamp((now-startedAt-3150)/300);
+    const gate=clamp((elapsed-exitAt)/300);
     const target=p*p*(3-2*p)*gate;
     const dt=last?Math.min(48,now-last):16;
-    last=now;
-    current+=(target-current)*(1-Math.exp(-dt/105));
-    if(Math.abs(target-current)<.001) current=target;
+    last=now;current+=(target-current)*(1-Math.exp(-dt/105));
+    if(Math.abs(target-current)<.001)current=target;
     title.style.setProperty('--approach-exit',current.toFixed(4));
-    if(current!==target || (gate<1 && p>0)) frame=requestAnimationFrame(render); else last=0;
+    if(elapsed<exitAt+300 || current!==target) frame=requestAnimationFrame(render);else last=0;
   }
-  const schedule=()=>{if(!frame) frame=requestAnimationFrame(render)};
-  const observer=new IntersectionObserver(entries=>{
-    if(!entries.some(entry=>entry.isIntersecting)) return;
-    if(reduced.matches) {title.classList.remove('approach-ready');observer.disconnect();return}
-    startedAt=performance.now();
-    title.classList.add('approach-played');
-    observer.disconnect();schedule();
+  const schedule=()=>{if(!frame&&startedAt!==null)frame=requestAnimationFrame(render)};
+  measure();updateLetters(0);title.classList.add('approach-ready');
+  observer=new IntersectionObserver(entries=>{
+    if(!entries.some(entry=>entry.isIntersecting))return;
+    if(reduced.matches){title.classList.remove('approach-ready');observer.disconnect();return}
+    measure();startedAt=performance.now();observer.disconnect();schedule();
   },{threshold:.18});
-  title.classList.add('approach-ready');
   observer.observe(title);
   window.addEventListener('scroll',schedule,{passive:true});
-  window.addEventListener('resize',schedule,{passive:true});
+  window.addEventListener('resize',()=>{if(!title.classList.contains('approach-resolved'))measure();schedule()},{passive:true});
   window.addEventListener('pageshow',schedule);
-  if(reduced.addEventListener) reduced.addEventListener('change',()=>{
-    if(reduced.matches) {observer.disconnect();title.classList.remove('approach-ready','approach-played');startedAt=null;}
-    schedule();
+  if(document.fonts)document.fonts.ready.then(()=>{if(!title.classList.contains('approach-resolved'))measure()});
+  if(reduced.addEventListener)reduced.addEventListener('change',()=>{
+    if(reduced.matches){observer.disconnect();title.classList.remove('approach-ready','approach-resolved','approach-answered');title.style.removeProperty('--approach-exit');startedAt=null}
   });
 })();
 </script>
