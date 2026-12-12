@@ -26,35 +26,37 @@
   
   <link rel="stylesheet" href="/styles.css?v=261212-contact-01">
   <style id="hero-motion-preview">
-/* Motion experiment 02: a measured horizontal glide, with no tracking changes. */
-.hero-motion-phrase {
-  position:relative;
+/* Motion experiment 03: a typographic wave across the complete headline.
+   Only transforms and opacity animate; the original line breaks stay in place. */
+.hero-motion-word {
   display:inline-block;
   vertical-align:baseline;
   white-space:nowrap;
-  max-width:100%;
-  --motion-distance:clamp(36px, 13vw, 180px);
 }
-.hero-motion-measure {visibility:hidden;user-select:none}
-.hero-motion-text {
-  position:absolute;
-  inset:0 auto auto 0;
-  white-space:nowrap;
-  letter-spacing:inherit;
+.hero-motion-dot {
+  display:inline-block;
+  vertical-align:baseline;
+  color:var(--pink);
+  transform-origin:50% 80%;
 }
-@keyframes hero-phrase-glide {
-  0%, 50%, 100% {transform:translate3d(0,0,0)}
-  25%, 75% {transform:translate3d(var(--motion-distance),0,0)}
+@keyframes hero-wave-word {
+  0% {transform:translate3d(var(--travel),.22em,0);opacity:0}
+  18% {opacity:1}
+  67% {transform:translate3d(var(--overshoot),0,0);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+  100% {transform:translate3d(0,0,0);opacity:1}
+}
+@keyframes hero-wave-dot {
+  0% {transform:translate3d(.8em,-.35em,0) scale(.5);opacity:0}
+  58% {transform:translate3d(-.035em,.015em,0) scale(1.16);opacity:1;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+  100% {transform:translate3d(0,0,0) scale(1);opacity:1}
 }
 @media (prefers-reduced-motion:no-preference) {
-  .portfolio-home .hero-title .hero-motion-text {
-    animation:hero-phrase-glide 6.4s cubic-bezier(.45,0,.55,1) .25s both !important;
+  .portfolio-home .hero-title .hero-motion-word {
+    animation:hero-wave-word 1.95s cubic-bezier(.18,.72,.24,1) calc(.16s + var(--sequence) * .14s) both !important;
   }
-}
-@media (prefers-reduced-motion:reduce) {
-  .hero-motion-phrase {display:inline;white-space:normal}
-  .hero-motion-measure {display:none}
-  .hero-motion-text {position:static;white-space:normal}
+  .portfolio-home .hero-title .hero-motion-dot {
+    animation:hero-wave-dot 1.08s cubic-bezier(.16,.76,.28,1) calc(.90s + var(--sequence) * .14s) both !important;
+  }
 }
 </style>
 
@@ -99,9 +101,9 @@
       </div>
 
       <h1 class="hero-title">
-        Ideas, systems<br>
-        <span class="accent-word">&amp; stories</span> for<br>
-        brands <span class="hero-motion-phrase"><span class="hero-motion-measure" aria-hidden="true">in motion.</span><span class="hero-motion-text">in motion.</span></span>
+        <span class="hero-motion-word" style="--sequence:0;--travel:-.72em;--overshoot:.035em">Ideas,</span> <span class="hero-motion-word" style="--sequence:1;--travel:-.72em;--overshoot:.035em">systems</span><br>
+        <span class="hero-motion-word accent-word" style="--sequence:2;--travel:.72em;--overshoot:-.035em">&amp;</span> <span class="hero-motion-word accent-word" style="--sequence:3;--travel:.72em;--overshoot:-.035em">stories</span> <span class="hero-motion-word" style="--sequence:4;--travel:.72em;--overshoot:-.035em">for</span><br>
+        <span class="hero-motion-word" style="--sequence:5;--travel:-.72em;--overshoot:.035em">brands</span> <span class="hero-motion-word" style="--sequence:6;--travel:-.72em;--overshoot:.035em">in</span> <span class="hero-motion-word" style="--sequence:7;--travel:-.72em;--overshoot:.035em">motion<span class="hero-motion-dot">.</span></span>
       </h1>
 
       <div class="hero-bottom">
