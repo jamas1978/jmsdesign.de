@@ -86,6 +86,8 @@ def common_ui(soup,lang,page):
         elif href.endswith("/privacy"): settext(a,u[13]);a["lang"]=lang
     if not soup.select_one('link[href^="/i18n.css"]'):
         soup.head.append(soup.new_tag("link",rel="stylesheet",href="/i18n.css?v=261212-editorial-01"))
+    for el in soup.select('script[src^="/script.js"],script[src^="/approach-motion.js"]'):
+        el["src"]=el["src"].split("?")[0]+"?v=261212-i18n-01"
     for link in soup.select('link[rel="alternate"][hreflang]'): link.decompose()
     for code,href in alternates(page):
         soup.head.append(soup.new_tag("link",rel="alternate",hreflang=code,href=href))
@@ -125,6 +127,7 @@ def home(soup,lang):
     soup.select_one(".experience-brands")["aria-label"]=u[15]
     setmany(soup.select(".experience-brands li"),BRANDS)
     for i,case in enumerate(soup.select("article.case")):
+        settext(case.select_one(".case-client"),FIG_NAMES[i] if i!=3 else "MINI")
         setmany(case.select(".case-meta span"),[f"{i+1:02d}",*d["meta"][i]])
         setmany(case.select(".case-tags span"),d["tags"][i])
         first=(d["proof"][0]+" · "+AGENCIES[i]) if AGENCIES[i] else d["proof"][2 if i==1 else 3]
@@ -139,7 +142,7 @@ def home(soup,lang):
     setmany(soup.select(".experience-tile__role"),d["roles"])
     for el,name in zip(soup.select(".experience-tile__client"),ARCHIVE_CLIENTS):
         accent=el.select_one(".experience-tile__accent");accent.extract();el.clear();el.append(name);el.append(accent)
-    names=[s.replace("later",LATER[lang]).replace(" agency","") if "later" in s else s for s in PROFILE_NAMES]
+    names=[s.replace("later",LATER[lang]) if "later" in s else s for s in PROFILE_NAMES]
     setmany(soup.select(".profile-aside li span"),names)
     setmany(soup.select(".profile-aside li em"),d["profile"])
     setmany(soup.select(".contact-kicker span"),d["contact"][:2])
@@ -154,7 +157,7 @@ def contact(soup,lang):
     title=u[2]+" — JMS · Jan Marko Schneider"
     meta(soup,title,d["intro"])
     setmany(soup.select(".info-kicker span"),[u[2],d["location"]])
-    head=soup.select_one(".info-title");head.clear();head.append(d["title"][0]);head.append(tag(soup,"span","accent",d["title"][1]))
+    head=soup.select_one(".info-title");head.clear();head.append("" if lang in ("es","fr","it") else d["title"][0]);head.append(tag(soup,"span","accent","".join(d["title"]) if lang in ("es","fr","it") else d["title"][1]))
     settext(soup.select_one(".info-intro"),d["intro"])
     setmany(soup.select(".info-card .info-label"),d["labels"])
     setmany(soup.select(".info-card h2"),d["heads"])
@@ -166,10 +169,11 @@ def contact(soup,lang):
 def case_page(soup,lang,page,source):
     idx=CASES.index(Path(page).stem);u=DATA[lang]["ui"]
     settext(soup.select_one(".project-back"),u[17])
+    settext(soup.select_one(".project-title-wrap .eyebrow"),source.select_one(".project-title-wrap .eyebrow").get_text(strip=True))
     next_span=soup.select_one(".project-next a span");source_next=source.select_one(".project-next a span")
     settext(next_span,source_next.get_text(strip=True))
     for el in soup.select("[aria-label]"):
-        if el.get("class")==["project-proof"] or "project-proof" in el.get("class",[]): el["aria-label"]=u[16]
+        if "case-results" in el.get("class",[]): el["aria-label"]=u[16]
     # The leading image is distinct from the captioned gallery. Gallery captions have
     # already been reviewed; use them as meaningful image descriptions as well.
     feature=soup.select_one(".project-feature img")
@@ -209,7 +213,14 @@ def update_original_hreflang():
             start=found[0].start()
             content=re.sub(pattern,"",content)
             content=content[:start]+links+content[start:]
+            content=re.sub(r'(/script\.js|/approach-motion\.js)\?v=[^"\s]+',r'\1?v=261212-i18n-01',content)
             path.write_text(content,encoding="utf-8")
+        for page in ("legal.html","privacy.html"):
+            path=ROOT/lang/page
+            if path.exists():
+                content=path.read_text(encoding="utf-8")
+                content=re.sub(r'(/script\.js)\?v=[^"\s]+',r'\1?v=261212-i18n-01',content)
+                path.write_text(content,encoding="utf-8")
 def sitemap():
     ns="http://www.sitemaps.org/schemas/sitemap/0.9";xhtml="http://www.w3.org/1999/xhtml"
     ET.register_namespace("",ns);ET.register_namespace("xhtml",xhtml)
