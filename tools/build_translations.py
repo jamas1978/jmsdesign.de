@@ -35,7 +35,7 @@ UI = {
     "fr": {"Work":"Projets","Profile":"Profil","Contact":"Contact","View full case":"Voir le projet","Legal Notice":"Mentions légales","Privacy Policy":"Politique de confidentialité","Challenge":"Défi","My role":"Mon rôle","Results":"Résultats"},
     "it": {"Work":"Progetti","Profile":"Profilo","Contact":"Contatti","View full case":"Vedi il progetto","Legal Notice":"Note legali","Privacy Policy":"Informativa sulla privacy","Challenge":"Sfida","My role":"Il mio ruolo","Results":"Risultati"},
     "pt": {"Work":"Projetos","Profile":"Perfil","Contact":"Contacto","View full case":"Ver projeto completo","Legal Notice":"Aviso legal","Privacy Policy":"Política de privacidade","Challenge":"Desafio","My role":"O meu papel","Results":"Resultados"},
-    "ja": {"Work":"実績","Profile":"プロフィール","Contact":"お問い合わせ","View full case":"プロジェクトを見る","Legal Notice":"法的情報","Privacy Policy":"プライバシーポリシー","Challenge":"課題","My role":"担当","Results":"成果"},
+    "ja": {"More ways to get in touch":"その他のお問い合わせ方法","Interested in working together?":"一緒にお仕事をしませんか？","Let’s talk.":"お気軽にご相談ください。","Work":"実績","Profile":"プロフィール","Contact":"お問い合わせ","View full case":"プロジェクトを見る","Legal Notice":"法的情報","Privacy Policy":"プライバシーポリシー","Challenge":"課題","My role":"担当","Results":"成果"},
     "zh": {"Work":"作品","Profile":"个人简介","Contact":"联系","View full case":"查看完整案例","Legal Notice":"法律声明","Privacy Policy":"隐私政策","Challenge":"挑战","My role":"我的职责","Results":"成果"},
 }
 # Preserve actual brand names, contact details, numerals and source campaign artwork.
@@ -122,6 +122,7 @@ def build(lang, model):
             if isinstance(n,Comment) or not n.parent or any(p.name in SKIP for p in n.parents):
                 continue
             if not (n.parent.name=="title" or n.find_parent("body")): continue
+            if n.find_parent("a", href=re.compile(r"^(mailto:|tel:)")): continue
             if n.find_parent(class_="language-switch") or n.find_parent(class_="hero-title") or n.find_parent(id="approach-title") or n.find_parent(id="archive-title"): continue
             if str(n).strip(): n.replace_with(NavigableString(tr(str(n))))
         for el in soup.find_all(True):
