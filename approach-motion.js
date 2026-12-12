@@ -30,9 +30,20 @@
   }
   let frame=0, startedAt=null, observer;
   const alphabet='abcdefghijklmnopqrstuvwxyz';
+  const lang=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
+  const kanaH='あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ';
+  const kanaK='アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲンガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポ';
+  const kanji='課題複雑明快発想創造構成情報思考理解表現設計方向価値意味視点方法選択言葉伝達仕事目標変化';
+  const han='挑战复杂创意清晰思想构成信息理解表达设计方向价值意义视角方法选择语言传达目标变化品牌沟通';
+
   const narrow='iljtf';const wide='mwobdgq';
   const finish=1800, answerAt=2030;
   function glyph(c,n,step){
+    if(lang==='ja'||lang==='zh'){
+      if(/^[\s、。，！？：；・「」『』（）]$/u.test(c.ch)) return c.ch;
+      const pool=lang==='zh'?han:/[\u3040-\u309f]/u.test(c.ch)?kanaH:/[\u30a0-\u30ff]/u.test(c.ch)?kanaK:kanji;
+      return pool[(n*11+step*7)%pool.length];
+    }
     if(c.ch===',') return ['.',':',','][Math.abs(n*3+step*7)%3];
     let pool=narrow.includes(c.ch.toLowerCase())?narrow:wide.includes(c.ch.toLowerCase())?wide:alphabet;
     const ch=pool[(n*11+step*7)%pool.length];
