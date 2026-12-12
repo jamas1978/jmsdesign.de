@@ -297,6 +297,43 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 .language-switch a{padding:6px 2px;color:var(--muted)}
 .language-switch a[aria-current="page"]{color:var(--ink);font-weight:700;border-bottom:2px solid var(--pink)}
 .language-switch>span{color:var(--muted)}
+/* Persistent language navigation, beside the menu on smaller screens. */
+.site-header .header-controls {
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:var(--space-4);
+  justify-self:end;
+}
+.site-header .header-controls .availability {min-width:0;gap:var(--space-2)}
+.site-header .header-controls .availability-dot {flex:0 0 auto}
+.site-header .language-switch {flex:0 0 auto;margin:0;gap:var(--space-1)}
+.site-header .language-switch a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:34px;
+  min-height:44px;
+  padding:0 var(--space-1);
+  border-bottom:0;
+}
+.site-header .language-switch a[aria-current="page"] {
+  border-bottom:0;
+  text-decoration:underline;
+  text-decoration-color:var(--pink);
+  text-decoration-thickness:2px;
+  text-underline-offset:5px;
+}
+@media (min-width:1001px) {
+  .site-header:has(.header-controls) {grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:var(--space-4)}
+}
+@media (max-width:1000px) {
+  .site-header .header-controls {gap:var(--space-2)}
+  .site-header .header-controls .mobile-menu-toggle {margin-left:0;flex:0 0 auto}
+  .site-header .language-switch a {min-width:36px}
+}
+
 @media(max-width:640px){.campaign-gallery .gallery-card img{padding:12px}.case-lanxess-page .project-feature img,.case-metro-page .project-feature img{padding:3vw}}
 
 /* Mobile navigation — compact coloured panel */
@@ -518,8 +555,8 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 /* Contact: direct personal contact instead of duplicate enquiry cards */
 .info-main .contact-cv{margin-top:clamp(44px,7vw,86px)}
 .info-main .info-grid{margin-top:clamp(42px,6vw,72px)}
-/* The language switch adds a row above the original typography-led hero. */
-.portfolio-home .hero{grid-template-rows:auto auto 1fr auto}
+/* Older preview snapshots still have a language row in the hero. */
+.portfolio-home .hero:has(> .language-switch){grid-template-rows:auto auto 1fr auto}
 
 .portfolio-home .work{padding-top:clamp(38px,5vw,80px);border-top:1px solid var(--line)}
 
