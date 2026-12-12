@@ -586,6 +586,12 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
 .project-story .story-label {color: var(--ink);
   margin: 0 0 12px;}
 
+/* Match the outcome divider to the existing case headline accent. */
+.case-audi .project-story {--case-accent:#e3283a}
+.case-qvest .project-story {--case-accent:#f05012}
+.case-cap-page .project-story {--case-accent:var(--cap-text-blue)}
+.case-mini-page .project-story {--case-accent:#8a3f2b}
+
 .project-story .story-block:last-child {
   border-top: 2px solid var(--case-accent, var(--pink));
 }
