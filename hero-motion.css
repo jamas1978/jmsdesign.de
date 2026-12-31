@@ -88,7 +88,7 @@
     grid-template-rows:auto auto auto;
   }
   .portfolio-home .hero-title {
-    margin-top:clamp(36px,6vh,56px);
-    margin-bottom:clamp(44px,12vw,64px);
+    margin-top:var(--fib-layout-5);
+    margin-bottom:var(--fib-layout-5);
   }
 }
