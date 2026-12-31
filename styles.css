@@ -826,18 +826,18 @@ img{image-rendering:auto;-ms-interpolation-mode:bicubic}
   --type-ui-size:14px;
   --type-metric-size:clamp(26px,4vw,60px);
   --type-contact-size:clamp(64px,11vw,180px);
-  --type-hero-leading:.95;
-  --type-h1-leading:1;
-  --type-h2-leading:.98;
-  --type-h3-leading:1.08;
-  --type-lead-leading:1.25;
+  --type-hero-leading:1.03;
+  --type-h1-leading:1.05;
+  --type-h2-leading:1.06;
+  --type-h3-leading:1.12;
+  --type-lead-leading:1.30;
   --type-copy-leading:1.5;
   --type-small-leading:1.4;
-  --type-display-tracking:-.065em;
-  --type-h1-tracking:-.055em;
-  --type-h2-tracking:-.050em;
-  --type-h3-tracking:-.035em;
-  --type-label-tracking:.07em;
+  --type-display-tracking:-.035em;
+  --type-h1-tracking:-.030em;
+  --type-h2-tracking:-.025em;
+  --type-h3-tracking:-.015em;
+  --type-label-tracking:.045em;
 }
 body {
   font-family:var(--display);
@@ -967,19 +967,19 @@ figcaption,.type-caption,.stat span,.visual-caption,.gallery-card figcaption,
 .contact-mail {
   font-size:var(--type-contact-size);
   font-weight:var(--type-medium);
-  line-height:.92;
+  line-height:.99;
   letter-spacing:-.025em;
 }
 /* Existing hero line breaks are language-specific, not alternate font styles. */
 @media(min-width:641px){
   html[lang="de"] .portfolio-home .hero-title {
-    --type-hero-size:clamp(56px,9.9vw,165px);
+    --type-hero-size:clamp(56px,9.75vw,162px);
   }
 }
 @media(max-width:1000px){.availability{font-size:0}}
 @media(max-width:640px){
   :root{
-    --type-hero-size:clamp(39px,12.6vw,80px);
+    --type-hero-size:clamp(39px,12.3vw,80px);
     --type-h1-size:clamp(42px,11vw,68px);
     --type-h2-size:clamp(33px,8vw,51px);
     --type-h2-compact-size:var(--type-h2-size);
@@ -989,7 +989,7 @@ figcaption,.type-caption,.stat span,.visual-caption,.gallery-card figcaption,
     --type-metric-size:clamp(26px,8vw,38px);
     --type-contact-size:18vw;
   }
-  html[lang="de"] .hero-title{--type-hero-size:min(14.8vw,76px)}
+  html[lang="de"] .hero-title{--type-hero-size:min(14.8vw,76px,calc((100vw - 2 * var(--pad)) / 6.65))}
 }
 /* Long headings must wrap rather than overflow narrow content columns. */
 h1,h2,h3,.type-h1,.type-h2,.type-h3,.experience-tile__client {
